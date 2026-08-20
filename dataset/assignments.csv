@@ -1,0 +1,501 @@
+assignment_id,title,description,subject_id,teacher_id,class_id,assigned_date,due_date,max_marks,status
+ASN000,Chemical Reactions,Complete all exercises.,SUB010,TCH037,CLS01B,2025-09-02,2025-09-12,100,Active
+ASN001,Indian Freedom Movement,Complete all exercises.,SUB010,TCH053,CLS07A,2025-08-10,2025-08-14,50,Active
+ASN002,Quadratic Equations Practice,Complete all exercises.,SUB003,TCH059,CLS12B,2025-09-28,2025-10-03,100,Active
+ASN003,Human Digestive System,Complete all exercises.,SUB007,TCH057,CLS07A,2025-09-05,2025-09-10,50,Active
+ASN004,Human Digestive System,Complete all exercises.,SUB026,TCH060,CLS07A,2025-09-05,2025-09-15,100,Active
+ASN005,Human Digestive System,Complete all exercises.,SUB013,TCH037,CLS10A,2025-08-30,2025-09-07,50,Active
+ASN006,Essay on Climate Change,Complete all exercises.,SUB013,TCH030,CLS02B,2025-08-01,2025-08-06,50,Active
+ASN007,Chemical Reactions,Complete all exercises.,SUB005,TCH053,CLS12B,2025-09-21,2025-09-27,100,Active
+ASN008,Python Functions,Complete all exercises.,SUB027,TCH041,CLS10C,2025-08-07,2025-08-15,20,Active
+ASN009,Chemical Reactions,Complete all exercises.,SUB006,TCH052,CLS12A,2025-09-18,2025-09-22,20,Active
+ASN010,Human Digestive System,Complete all exercises.,SUB026,TCH054,CLS12B,2025-09-14,2025-09-19,20,Active
+ASN011,Human Digestive System,Complete all exercises.,SUB014,TCH060,CLS12C,2025-09-07,2025-09-15,100,Active
+ASN012,Python Functions,Complete all exercises.,SUB017,TCH014,CLS05B,2025-09-19,2025-09-26,20,Active
+ASN013,Chemical Reactions,Complete all exercises.,SUB008,TCH009,CLS02B,2025-08-28,2025-09-04,20,Active
+ASN014,Python Functions,Complete all exercises.,SUB003,TCH016,CLS12A,2025-08-16,2025-08-25,100,Active
+ASN015,Quadratic Equations Practice,Complete all exercises.,SUB027,TCH009,CLS11C,2025-09-15,2025-09-23,100,Active
+ASN016,Human Digestive System,Complete all exercises.,SUB022,TCH003,CLS06C,2025-08-05,2025-08-14,20,Active
+ASN017,Chemical Reactions,Complete all exercises.,SUB014,TCH033,CLS01C,2025-08-08,2025-08-13,20,Active
+ASN018,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH016,CLS01C,2025-08-27,2025-09-04,20,Active
+ASN019,Indian Freedom Movement,Complete all exercises.,SUB026,TCH007,CLS01B,2025-08-07,2025-08-10,50,Active
+ASN020,Indian Freedom Movement,Complete all exercises.,SUB004,TCH040,CLS05B,2025-09-06,2025-09-09,100,Active
+ASN021,Chemical Reactions,Complete all exercises.,SUB021,TCH053,CLS10C,2025-08-29,2025-09-04,20,Active
+ASN022,Human Digestive System,Complete all exercises.,SUB015,TCH046,CLS04B,2025-09-28,2025-10-03,20,Active
+ASN023,Chemical Reactions,Complete all exercises.,SUB014,TCH012,CLS05A,2025-08-13,2025-08-17,50,Active
+ASN024,Quadratic Equations Practice,Complete all exercises.,SUB015,TCH060,CLS08A,2025-08-29,2025-09-06,20,Active
+ASN025,Human Digestive System,Complete all exercises.,SUB004,TCH055,CLS05C,2025-08-17,2025-08-21,100,Active
+ASN026,Essay on Climate Change,Complete all exercises.,SUB013,TCH042,CLS04B,2025-09-04,2025-09-09,100,Active
+ASN027,Human Digestive System,Complete all exercises.,SUB025,TCH054,CLS02A,2025-09-05,2025-09-11,100,Active
+ASN028,Essay on Climate Change,Complete all exercises.,SUB003,TCH021,CLS12B,2025-09-27,2025-10-05,100,Active
+ASN029,Chemical Reactions,Complete all exercises.,SUB029,TCH008,CLS10C,2025-08-31,2025-09-03,50,Active
+ASN030,Indian Freedom Movement,Complete all exercises.,SUB022,TCH016,CLS12C,2025-09-11,2025-09-14,50,Active
+ASN031,Python Functions,Complete all exercises.,SUB010,TCH055,CLS05B,2025-09-20,2025-09-29,100,Active
+ASN032,Quadratic Equations Practice,Complete all exercises.,SUB004,TCH014,CLS06B,2025-08-15,2025-08-18,100,Active
+ASN033,Indian Freedom Movement,Complete all exercises.,SUB007,TCH012,CLS04B,2025-09-17,2025-09-22,20,Active
+ASN034,Indian Freedom Movement,Complete all exercises.,SUB028,TCH044,CLS08B,2025-09-23,2025-09-30,50,Active
+ASN035,Human Digestive System,Complete all exercises.,SUB007,TCH016,CLS05B,2025-09-28,2025-10-02,100,Active
+ASN036,Python Functions,Complete all exercises.,SUB029,TCH028,CLS06B,2025-09-27,2025-10-07,20,Active
+ASN037,Essay on Climate Change,Complete all exercises.,SUB018,TCH025,CLS03A,2025-09-20,2025-09-24,100,Active
+ASN038,Human Digestive System,Complete all exercises.,SUB028,TCH035,CLS03C,2025-09-09,2025-09-19,100,Active
+ASN039,Python Functions,Complete all exercises.,SUB027,TCH036,CLS10C,2025-08-07,2025-08-15,20,Active
+ASN040,Human Digestive System,Complete all exercises.,SUB011,TCH007,CLS01C,2025-09-25,2025-09-30,100,Active
+ASN041,Chemical Reactions,Complete all exercises.,SUB014,TCH031,CLS05C,2025-09-17,2025-09-23,50,Active
+ASN042,Quadratic Equations Practice,Complete all exercises.,SUB005,TCH036,CLS06C,2025-09-27,2025-10-05,50,Active
+ASN043,Python Functions,Complete all exercises.,SUB006,TCH028,CLS05C,2025-08-20,2025-08-28,20,Active
+ASN044,Chemical Reactions,Complete all exercises.,SUB020,TCH026,CLS08B,2025-08-21,2025-08-28,100,Active
+ASN045,Python Functions,Complete all exercises.,SUB024,TCH054,CLS10C,2025-08-18,2025-08-26,100,Active
+ASN046,Indian Freedom Movement,Complete all exercises.,SUB018,TCH040,CLS09C,2025-09-01,2025-09-09,20,Active
+ASN047,Python Functions,Complete all exercises.,SUB002,TCH053,CLS10C,2025-09-18,2025-09-26,20,Active
+ASN048,Human Digestive System,Complete all exercises.,SUB012,TCH053,CLS09C,2025-09-20,2025-09-29,50,Active
+ASN049,Human Digestive System,Complete all exercises.,SUB008,TCH055,CLS04C,2025-09-10,2025-09-18,20,Active
+ASN050,Python Functions,Complete all exercises.,SUB009,TCH018,CLS06C,2025-08-18,2025-08-28,50,Active
+ASN051,Indian Freedom Movement,Complete all exercises.,SUB002,TCH035,CLS08B,2025-08-09,2025-08-18,100,Active
+ASN052,Essay on Climate Change,Complete all exercises.,SUB013,TCH040,CLS01A,2025-08-10,2025-08-13,20,Active
+ASN053,Human Digestive System,Complete all exercises.,SUB010,TCH053,CLS10B,2025-09-27,2025-09-30,20,Active
+ASN054,Essay on Climate Change,Complete all exercises.,SUB007,TCH021,CLS12B,2025-08-31,2025-09-06,20,Active
+ASN055,Indian Freedom Movement,Complete all exercises.,SUB029,TCH010,CLS12C,2025-09-07,2025-09-12,50,Active
+ASN056,Python Functions,Complete all exercises.,SUB019,TCH021,CLS08A,2025-08-11,2025-08-18,100,Active
+ASN057,Indian Freedom Movement,Complete all exercises.,SUB009,TCH044,CLS11C,2025-08-03,2025-08-09,50,Active
+ASN058,Quadratic Equations Practice,Complete all exercises.,SUB019,TCH030,CLS06B,2025-09-30,2025-10-06,20,Active
+ASN059,Quadratic Equations Practice,Complete all exercises.,SUB019,TCH038,CLS12B,2025-09-28,2025-10-07,20,Active
+ASN060,Human Digestive System,Complete all exercises.,SUB027,TCH055,CLS11B,2025-09-20,2025-09-26,20,Active
+ASN061,Python Functions,Complete all exercises.,SUB012,TCH047,CLS10B,2025-08-12,2025-08-19,20,Active
+ASN062,Human Digestive System,Complete all exercises.,SUB030,TCH036,CLS05A,2025-08-30,2025-09-02,50,Active
+ASN063,Indian Freedom Movement,Complete all exercises.,SUB029,TCH025,CLS06A,2025-08-22,2025-08-28,20,Active
+ASN064,Quadratic Equations Practice,Complete all exercises.,SUB026,TCH040,CLS05B,2025-09-17,2025-09-27,100,Active
+ASN065,Chemical Reactions,Complete all exercises.,SUB006,TCH036,CLS12C,2025-09-28,2025-10-01,100,Active
+ASN066,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH020,CLS03B,2025-09-04,2025-09-11,100,Active
+ASN067,Quadratic Equations Practice,Complete all exercises.,SUB014,TCH050,CLS11A,2025-08-05,2025-08-10,50,Active
+ASN068,Essay on Climate Change,Complete all exercises.,SUB023,TCH055,CLS05C,2025-09-29,2025-10-07,100,Active
+ASN069,Python Functions,Complete all exercises.,SUB019,TCH006,CLS03B,2025-08-13,2025-08-22,100,Active
+ASN070,Python Functions,Complete all exercises.,SUB029,TCH036,CLS06A,2025-08-22,2025-09-01,20,Active
+ASN071,Indian Freedom Movement,Complete all exercises.,SUB019,TCH013,CLS09B,2025-09-22,2025-09-27,20,Active
+ASN072,Essay on Climate Change,Complete all exercises.,SUB008,TCH025,CLS08A,2025-09-23,2025-09-28,100,Active
+ASN073,Human Digestive System,Complete all exercises.,SUB025,TCH016,CLS02B,2025-08-21,2025-08-31,100,Active
+ASN074,Indian Freedom Movement,Complete all exercises.,SUB001,TCH025,CLS06B,2025-08-24,2025-09-03,50,Active
+ASN075,Quadratic Equations Practice,Complete all exercises.,SUB004,TCH027,CLS07C,2025-09-20,2025-09-27,50,Active
+ASN076,Human Digestive System,Complete all exercises.,SUB018,TCH045,CLS07A,2025-08-31,2025-09-07,50,Active
+ASN077,Quadratic Equations Practice,Complete all exercises.,SUB019,TCH024,CLS07B,2025-09-05,2025-09-10,50,Active
+ASN078,Python Functions,Complete all exercises.,SUB013,TCH021,CLS02A,2025-09-25,2025-10-02,50,Active
+ASN079,Python Functions,Complete all exercises.,SUB029,TCH057,CLS12B,2025-09-09,2025-09-16,20,Active
+ASN080,Quadratic Equations Practice,Complete all exercises.,SUB015,TCH050,CLS06C,2025-09-20,2025-09-26,50,Active
+ASN081,Essay on Climate Change,Complete all exercises.,SUB029,TCH044,CLS10C,2025-09-04,2025-09-07,50,Active
+ASN082,Python Functions,Complete all exercises.,SUB022,TCH038,CLS07B,2025-08-13,2025-08-17,20,Active
+ASN083,Human Digestive System,Complete all exercises.,SUB014,TCH055,CLS01C,2025-09-16,2025-09-22,100,Active
+ASN084,Chemical Reactions,Complete all exercises.,SUB024,TCH016,CLS09B,2025-08-12,2025-08-21,50,Active
+ASN085,Human Digestive System,Complete all exercises.,SUB020,TCH003,CLS12B,2025-08-16,2025-08-22,100,Active
+ASN086,Human Digestive System,Complete all exercises.,SUB029,TCH029,CLS10B,2025-09-28,2025-10-01,100,Active
+ASN087,Essay on Climate Change,Complete all exercises.,SUB006,TCH016,CLS06B,2025-08-09,2025-08-18,100,Active
+ASN088,Indian Freedom Movement,Complete all exercises.,SUB010,TCH036,CLS03B,2025-08-11,2025-08-19,50,Active
+ASN089,Human Digestive System,Complete all exercises.,SUB023,TCH010,CLS03C,2025-08-10,2025-08-20,100,Active
+ASN090,Quadratic Equations Practice,Complete all exercises.,SUB012,TCH049,CLS04A,2025-09-06,2025-09-09,20,Active
+ASN091,Human Digestive System,Complete all exercises.,SUB017,TCH013,CLS05A,2025-08-22,2025-08-28,20,Active
+ASN092,Quadratic Equations Practice,Complete all exercises.,SUB009,TCH006,CLS06B,2025-08-08,2025-08-11,50,Active
+ASN093,Human Digestive System,Complete all exercises.,SUB017,TCH035,CLS03C,2025-09-16,2025-09-22,50,Active
+ASN094,Chemical Reactions,Complete all exercises.,SUB006,TCH045,CLS08C,2025-09-10,2025-09-15,20,Active
+ASN095,Indian Freedom Movement,Complete all exercises.,SUB023,TCH008,CLS01C,2025-09-11,2025-09-19,20,Active
+ASN096,Indian Freedom Movement,Complete all exercises.,SUB011,TCH008,CLS03C,2025-09-15,2025-09-24,100,Active
+ASN097,Essay on Climate Change,Complete all exercises.,SUB027,TCH023,CLS08C,2025-09-25,2025-09-30,50,Active
+ASN098,Essay on Climate Change,Complete all exercises.,SUB005,TCH010,CLS02C,2025-08-24,2025-09-02,50,Active
+ASN099,Indian Freedom Movement,Complete all exercises.,SUB003,TCH023,CLS07B,2025-08-27,2025-08-31,50,Active
+ASN100,Python Functions,Complete all exercises.,SUB003,TCH057,CLS01B,2025-09-18,2025-09-27,50,Active
+ASN101,Quadratic Equations Practice,Complete all exercises.,SUB014,TCH013,CLS07A,2025-08-09,2025-08-15,50,Active
+ASN102,Human Digestive System,Complete all exercises.,SUB001,TCH042,CLS12B,2025-09-07,2025-09-12,20,Active
+ASN103,Indian Freedom Movement,Complete all exercises.,SUB016,TCH019,CLS11B,2025-09-01,2025-09-04,100,Active
+ASN104,Quadratic Equations Practice,Complete all exercises.,SUB022,TCH033,CLS01B,2025-08-18,2025-08-26,50,Active
+ASN105,Chemical Reactions,Complete all exercises.,SUB011,TCH022,CLS03A,2025-08-07,2025-08-13,20,Active
+ASN106,Essay on Climate Change,Complete all exercises.,SUB016,TCH034,CLS10A,2025-08-20,2025-08-23,20,Active
+ASN107,Human Digestive System,Complete all exercises.,SUB029,TCH019,CLS06A,2025-09-18,2025-09-24,50,Active
+ASN108,Chemical Reactions,Complete all exercises.,SUB005,TCH024,CLS09C,2025-08-09,2025-08-14,100,Active
+ASN109,Indian Freedom Movement,Complete all exercises.,SUB025,TCH038,CLS08C,2025-09-13,2025-09-16,50,Active
+ASN110,Indian Freedom Movement,Complete all exercises.,SUB004,TCH056,CLS06C,2025-09-20,2025-09-23,50,Active
+ASN111,Essay on Climate Change,Complete all exercises.,SUB020,TCH001,CLS03B,2025-08-07,2025-08-13,50,Active
+ASN112,Indian Freedom Movement,Complete all exercises.,SUB018,TCH030,CLS06B,2025-08-13,2025-08-16,50,Active
+ASN113,Human Digestive System,Complete all exercises.,SUB018,TCH037,CLS11C,2025-08-03,2025-08-12,100,Active
+ASN114,Chemical Reactions,Complete all exercises.,SUB019,TCH017,CLS04A,2025-09-28,2025-10-07,100,Active
+ASN115,Essay on Climate Change,Complete all exercises.,SUB005,TCH043,CLS11B,2025-08-17,2025-08-25,20,Active
+ASN116,Chemical Reactions,Complete all exercises.,SUB029,TCH019,CLS02C,2025-08-28,2025-09-02,20,Active
+ASN117,Human Digestive System,Complete all exercises.,SUB013,TCH032,CLS06C,2025-08-29,2025-09-02,50,Active
+ASN118,Python Functions,Complete all exercises.,SUB007,TCH019,CLS02C,2025-09-01,2025-09-04,20,Active
+ASN119,Indian Freedom Movement,Complete all exercises.,SUB025,TCH013,CLS05B,2025-08-29,2025-09-07,100,Active
+ASN120,Human Digestive System,Complete all exercises.,SUB002,TCH021,CLS06C,2025-09-25,2025-10-01,100,Active
+ASN121,Chemical Reactions,Complete all exercises.,SUB002,TCH054,CLS07C,2025-09-02,2025-09-06,100,Active
+ASN122,Python Functions,Complete all exercises.,SUB030,TCH036,CLS02A,2025-08-14,2025-08-17,100,Active
+ASN123,Chemical Reactions,Complete all exercises.,SUB026,TCH050,CLS08C,2025-08-16,2025-08-26,20,Active
+ASN124,Essay on Climate Change,Complete all exercises.,SUB025,TCH027,CLS01B,2025-08-18,2025-08-23,50,Active
+ASN125,Chemical Reactions,Complete all exercises.,SUB013,TCH037,CLS11C,2025-08-26,2025-09-05,50,Active
+ASN126,Python Functions,Complete all exercises.,SUB002,TCH008,CLS01B,2025-08-29,2025-09-04,50,Active
+ASN127,Chemical Reactions,Complete all exercises.,SUB025,TCH017,CLS04A,2025-09-10,2025-09-14,20,Active
+ASN128,Python Functions,Complete all exercises.,SUB004,TCH043,CLS11C,2025-09-01,2025-09-08,50,Active
+ASN129,Python Functions,Complete all exercises.,SUB018,TCH046,CLS08B,2025-08-12,2025-08-22,100,Active
+ASN130,Chemical Reactions,Complete all exercises.,SUB029,TCH009,CLS02B,2025-09-10,2025-09-16,20,Active
+ASN131,Indian Freedom Movement,Complete all exercises.,SUB014,TCH035,CLS11C,2025-08-31,2025-09-06,20,Active
+ASN132,Python Functions,Complete all exercises.,SUB013,TCH005,CLS07B,2025-08-11,2025-08-18,50,Active
+ASN133,Essay on Climate Change,Complete all exercises.,SUB011,TCH053,CLS12B,2025-09-25,2025-09-30,20,Active
+ASN134,Quadratic Equations Practice,Complete all exercises.,SUB006,TCH045,CLS07B,2025-08-21,2025-08-29,50,Active
+ASN135,Python Functions,Complete all exercises.,SUB017,TCH048,CLS09C,2025-09-23,2025-10-03,50,Active
+ASN136,Chemical Reactions,Complete all exercises.,SUB012,TCH010,CLS02C,2025-09-15,2025-09-20,50,Active
+ASN137,Chemical Reactions,Complete all exercises.,SUB016,TCH052,CLS07B,2025-09-01,2025-09-06,100,Active
+ASN138,Human Digestive System,Complete all exercises.,SUB020,TCH003,CLS09C,2025-08-20,2025-08-29,100,Active
+ASN139,Quadratic Equations Practice,Complete all exercises.,SUB011,TCH037,CLS11C,2025-08-20,2025-08-27,20,Active
+ASN140,Indian Freedom Movement,Complete all exercises.,SUB029,TCH052,CLS11C,2025-09-14,2025-09-24,50,Active
+ASN141,Indian Freedom Movement,Complete all exercises.,SUB006,TCH013,CLS05A,2025-08-07,2025-08-13,100,Active
+ASN142,Python Functions,Complete all exercises.,SUB026,TCH016,CLS01B,2025-08-19,2025-08-25,20,Active
+ASN143,Essay on Climate Change,Complete all exercises.,SUB028,TCH031,CLS04A,2025-08-25,2025-09-02,50,Active
+ASN144,Essay on Climate Change,Complete all exercises.,SUB004,TCH012,CLS05B,2025-09-15,2025-09-25,100,Active
+ASN145,Essay on Climate Change,Complete all exercises.,SUB027,TCH039,CLS07C,2025-09-27,2025-09-30,50,Active
+ASN146,Essay on Climate Change,Complete all exercises.,SUB023,TCH012,CLS12C,2025-09-01,2025-09-06,50,Active
+ASN147,Indian Freedom Movement,Complete all exercises.,SUB012,TCH059,CLS10C,2025-08-27,2025-08-31,50,Active
+ASN148,Human Digestive System,Complete all exercises.,SUB027,TCH010,CLS12A,2025-08-08,2025-08-12,100,Active
+ASN149,Human Digestive System,Complete all exercises.,SUB003,TCH004,CLS07C,2025-09-01,2025-09-05,20,Active
+ASN150,Chemical Reactions,Complete all exercises.,SUB007,TCH006,CLS02C,2025-09-09,2025-09-13,20,Active
+ASN151,Indian Freedom Movement,Complete all exercises.,SUB001,TCH058,CLS09C,2025-08-25,2025-09-04,100,Active
+ASN152,Chemical Reactions,Complete all exercises.,SUB029,TCH052,CLS04A,2025-08-11,2025-08-14,50,Active
+ASN153,Chemical Reactions,Complete all exercises.,SUB020,TCH027,CLS03C,2025-09-04,2025-09-11,100,Active
+ASN154,Human Digestive System,Complete all exercises.,SUB014,TCH050,CLS10A,2025-09-01,2025-09-08,20,Active
+ASN155,Chemical Reactions,Complete all exercises.,SUB002,TCH027,CLS07A,2025-09-25,2025-10-04,20,Active
+ASN156,Human Digestive System,Complete all exercises.,SUB011,TCH021,CLS08C,2025-09-04,2025-09-14,100,Active
+ASN157,Essay on Climate Change,Complete all exercises.,SUB012,TCH036,CLS12C,2025-08-25,2025-08-28,50,Active
+ASN158,Chemical Reactions,Complete all exercises.,SUB005,TCH047,CLS12C,2025-09-14,2025-09-19,20,Active
+ASN159,Chemical Reactions,Complete all exercises.,SUB002,TCH024,CLS06A,2025-09-06,2025-09-10,50,Active
+ASN160,Chemical Reactions,Complete all exercises.,SUB025,TCH054,CLS05A,2025-08-10,2025-08-20,100,Active
+ASN161,Quadratic Equations Practice,Complete all exercises.,SUB028,TCH004,CLS06A,2025-09-08,2025-09-15,50,Active
+ASN162,Python Functions,Complete all exercises.,SUB014,TCH057,CLS01B,2025-08-31,2025-09-07,100,Active
+ASN163,Quadratic Equations Practice,Complete all exercises.,SUB019,TCH037,CLS08A,2025-08-31,2025-09-10,20,Active
+ASN164,Human Digestive System,Complete all exercises.,SUB012,TCH036,CLS04B,2025-09-16,2025-09-22,100,Active
+ASN165,Python Functions,Complete all exercises.,SUB004,TCH021,CLS03A,2025-08-05,2025-08-08,50,Active
+ASN166,Python Functions,Complete all exercises.,SUB017,TCH028,CLS02B,2025-09-04,2025-09-08,50,Active
+ASN167,Chemical Reactions,Complete all exercises.,SUB010,TCH046,CLS07C,2025-08-14,2025-08-18,20,Active
+ASN168,Human Digestive System,Complete all exercises.,SUB015,TCH055,CLS11A,2025-08-11,2025-08-21,20,Active
+ASN169,Human Digestive System,Complete all exercises.,SUB029,TCH007,CLS04B,2025-09-08,2025-09-14,50,Active
+ASN170,Quadratic Equations Practice,Complete all exercises.,SUB008,TCH053,CLS04C,2025-09-29,2025-10-03,50,Active
+ASN171,Chemical Reactions,Complete all exercises.,SUB001,TCH003,CLS09C,2025-09-01,2025-09-08,100,Active
+ASN172,Human Digestive System,Complete all exercises.,SUB007,TCH014,CLS07C,2025-08-27,2025-09-01,20,Active
+ASN173,Quadratic Equations Practice,Complete all exercises.,SUB016,TCH033,CLS09A,2025-09-29,2025-10-06,100,Active
+ASN174,Chemical Reactions,Complete all exercises.,SUB017,TCH057,CLS07B,2025-08-10,2025-08-15,50,Active
+ASN175,Human Digestive System,Complete all exercises.,SUB030,TCH010,CLS11C,2025-09-27,2025-10-05,50,Active
+ASN176,Chemical Reactions,Complete all exercises.,SUB005,TCH010,CLS01B,2025-09-20,2025-09-26,50,Active
+ASN177,Essay on Climate Change,Complete all exercises.,SUB020,TCH018,CLS10A,2025-09-16,2025-09-19,100,Active
+ASN178,Essay on Climate Change,Complete all exercises.,SUB022,TCH048,CLS11B,2025-08-19,2025-08-27,100,Active
+ASN179,Human Digestive System,Complete all exercises.,SUB007,TCH052,CLS01A,2025-08-22,2025-08-31,20,Active
+ASN180,Chemical Reactions,Complete all exercises.,SUB002,TCH032,CLS02A,2025-09-13,2025-09-23,50,Active
+ASN181,Essay on Climate Change,Complete all exercises.,SUB022,TCH021,CLS03C,2025-08-10,2025-08-13,20,Active
+ASN182,Quadratic Equations Practice,Complete all exercises.,SUB008,TCH020,CLS07B,2025-09-10,2025-09-20,50,Active
+ASN183,Chemical Reactions,Complete all exercises.,SUB001,TCH024,CLS07C,2025-08-26,2025-09-03,100,Active
+ASN184,Human Digestive System,Complete all exercises.,SUB027,TCH011,CLS06C,2025-08-31,2025-09-09,50,Active
+ASN185,Human Digestive System,Complete all exercises.,SUB019,TCH024,CLS08B,2025-09-24,2025-10-03,100,Active
+ASN186,Human Digestive System,Complete all exercises.,SUB011,TCH047,CLS01A,2025-08-12,2025-08-19,20,Active
+ASN187,Python Functions,Complete all exercises.,SUB002,TCH019,CLS01B,2025-09-20,2025-09-29,100,Active
+ASN188,Human Digestive System,Complete all exercises.,SUB023,TCH005,CLS11B,2025-09-01,2025-09-11,50,Active
+ASN189,Python Functions,Complete all exercises.,SUB006,TCH028,CLS01B,2025-09-14,2025-09-21,50,Active
+ASN190,Indian Freedom Movement,Complete all exercises.,SUB012,TCH026,CLS10A,2025-08-04,2025-08-12,50,Active
+ASN191,Python Functions,Complete all exercises.,SUB019,TCH043,CLS07C,2025-08-26,2025-09-01,20,Active
+ASN192,Essay on Climate Change,Complete all exercises.,SUB011,TCH051,CLS06A,2025-09-10,2025-09-15,100,Active
+ASN193,Essay on Climate Change,Complete all exercises.,SUB020,TCH037,CLS10B,2025-08-16,2025-08-26,50,Active
+ASN194,Human Digestive System,Complete all exercises.,SUB017,TCH011,CLS03C,2025-09-05,2025-09-15,20,Active
+ASN195,Python Functions,Complete all exercises.,SUB029,TCH056,CLS12B,2025-09-01,2025-09-10,20,Active
+ASN196,Chemical Reactions,Complete all exercises.,SUB014,TCH038,CLS11B,2025-08-26,2025-08-29,20,Active
+ASN197,Chemical Reactions,Complete all exercises.,SUB024,TCH011,CLS09C,2025-08-08,2025-08-13,20,Active
+ASN198,Chemical Reactions,Complete all exercises.,SUB018,TCH044,CLS07B,2025-08-28,2025-08-31,50,Active
+ASN199,Indian Freedom Movement,Complete all exercises.,SUB008,TCH054,CLS11B,2025-09-16,2025-09-25,20,Active
+ASN200,Human Digestive System,Complete all exercises.,SUB012,TCH047,CLS06C,2025-09-09,2025-09-17,100,Active
+ASN201,Chemical Reactions,Complete all exercises.,SUB023,TCH050,CLS06B,2025-09-20,2025-09-25,20,Active
+ASN202,Essay on Climate Change,Complete all exercises.,SUB009,TCH013,CLS06B,2025-08-31,2025-09-03,100,Active
+ASN203,Human Digestive System,Complete all exercises.,SUB019,TCH059,CLS03C,2025-09-15,2025-09-24,50,Active
+ASN204,Python Functions,Complete all exercises.,SUB002,TCH024,CLS12B,2025-08-08,2025-08-11,20,Active
+ASN205,Python Functions,Complete all exercises.,SUB017,TCH055,CLS05B,2025-08-08,2025-08-12,50,Active
+ASN206,Python Functions,Complete all exercises.,SUB020,TCH018,CLS02C,2025-09-09,2025-09-12,50,Active
+ASN207,Indian Freedom Movement,Complete all exercises.,SUB018,TCH022,CLS09C,2025-08-05,2025-08-11,100,Active
+ASN208,Essay on Climate Change,Complete all exercises.,SUB016,TCH034,CLS02C,2025-08-27,2025-09-01,20,Active
+ASN209,Chemical Reactions,Complete all exercises.,SUB009,TCH059,CLS11A,2025-08-05,2025-08-11,20,Active
+ASN210,Human Digestive System,Complete all exercises.,SUB016,TCH001,CLS05B,2025-09-04,2025-09-08,20,Active
+ASN211,Indian Freedom Movement,Complete all exercises.,SUB002,TCH030,CLS06A,2025-08-28,2025-08-31,20,Active
+ASN212,Chemical Reactions,Complete all exercises.,SUB029,TCH056,CLS08C,2025-09-17,2025-09-27,20,Active
+ASN213,Indian Freedom Movement,Complete all exercises.,SUB005,TCH003,CLS12A,2025-08-13,2025-08-20,50,Active
+ASN214,Human Digestive System,Complete all exercises.,SUB026,TCH016,CLS05B,2025-08-03,2025-08-11,50,Active
+ASN215,Python Functions,Complete all exercises.,SUB007,TCH050,CLS03B,2025-09-26,2025-10-01,50,Active
+ASN216,Human Digestive System,Complete all exercises.,SUB023,TCH048,CLS02A,2025-09-12,2025-09-15,20,Active
+ASN217,Quadratic Equations Practice,Complete all exercises.,SUB011,TCH023,CLS08C,2025-09-03,2025-09-08,50,Active
+ASN218,Human Digestive System,Complete all exercises.,SUB021,TCH026,CLS06A,2025-08-25,2025-08-31,100,Active
+ASN219,Chemical Reactions,Complete all exercises.,SUB002,TCH022,CLS01B,2025-09-05,2025-09-09,50,Active
+ASN220,Quadratic Equations Practice,Complete all exercises.,SUB017,TCH059,CLS09B,2025-09-25,2025-09-30,100,Active
+ASN221,Python Functions,Complete all exercises.,SUB017,TCH017,CLS06A,2025-09-01,2025-09-09,50,Active
+ASN222,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH011,CLS12B,2025-08-17,2025-08-22,50,Active
+ASN223,Python Functions,Complete all exercises.,SUB020,TCH006,CLS11C,2025-08-19,2025-08-28,50,Active
+ASN224,Python Functions,Complete all exercises.,SUB026,TCH037,CLS04B,2025-09-17,2025-09-23,20,Active
+ASN225,Chemical Reactions,Complete all exercises.,SUB003,TCH021,CLS07A,2025-08-24,2025-08-31,50,Active
+ASN226,Human Digestive System,Complete all exercises.,SUB027,TCH056,CLS10A,2025-08-09,2025-08-14,100,Active
+ASN227,Chemical Reactions,Complete all exercises.,SUB012,TCH057,CLS06A,2025-08-03,2025-08-10,100,Active
+ASN228,Essay on Climate Change,Complete all exercises.,SUB028,TCH057,CLS06B,2025-09-21,2025-09-27,100,Active
+ASN229,Quadratic Equations Practice,Complete all exercises.,SUB012,TCH060,CLS12B,2025-09-27,2025-10-02,100,Active
+ASN230,Chemical Reactions,Complete all exercises.,SUB012,TCH036,CLS08C,2025-08-28,2025-09-04,100,Active
+ASN231,Indian Freedom Movement,Complete all exercises.,SUB020,TCH007,CLS07A,2025-09-27,2025-10-07,100,Active
+ASN232,Python Functions,Complete all exercises.,SUB017,TCH020,CLS10A,2025-08-14,2025-08-20,100,Active
+ASN233,Essay on Climate Change,Complete all exercises.,SUB006,TCH053,CLS04C,2025-09-24,2025-10-03,20,Active
+ASN234,Python Functions,Complete all exercises.,SUB019,TCH033,CLS06C,2025-09-14,2025-09-20,50,Active
+ASN235,Python Functions,Complete all exercises.,SUB010,TCH016,CLS06A,2025-08-20,2025-08-30,100,Active
+ASN236,Essay on Climate Change,Complete all exercises.,SUB016,TCH051,CLS09A,2025-08-05,2025-08-11,20,Active
+ASN237,Chemical Reactions,Complete all exercises.,SUB017,TCH055,CLS07C,2025-08-08,2025-08-15,50,Active
+ASN238,Chemical Reactions,Complete all exercises.,SUB010,TCH004,CLS09C,2025-09-26,2025-09-29,100,Active
+ASN239,Python Functions,Complete all exercises.,SUB014,TCH017,CLS08C,2025-09-10,2025-09-16,20,Active
+ASN240,Chemical Reactions,Complete all exercises.,SUB021,TCH056,CLS07B,2025-09-04,2025-09-13,50,Active
+ASN241,Python Functions,Complete all exercises.,SUB011,TCH017,CLS05A,2025-08-04,2025-08-08,50,Active
+ASN242,Essay on Climate Change,Complete all exercises.,SUB011,TCH023,CLS03B,2025-08-09,2025-08-17,100,Active
+ASN243,Human Digestive System,Complete all exercises.,SUB005,TCH052,CLS11C,2025-08-03,2025-08-12,100,Active
+ASN244,Chemical Reactions,Complete all exercises.,SUB013,TCH053,CLS09B,2025-09-09,2025-09-16,20,Active
+ASN245,Chemical Reactions,Complete all exercises.,SUB006,TCH057,CLS08B,2025-09-22,2025-10-01,50,Active
+ASN246,Chemical Reactions,Complete all exercises.,SUB011,TCH033,CLS11B,2025-09-07,2025-09-11,50,Active
+ASN247,Quadratic Equations Practice,Complete all exercises.,SUB004,TCH009,CLS01B,2025-08-04,2025-08-10,100,Active
+ASN248,Quadratic Equations Practice,Complete all exercises.,SUB008,TCH006,CLS08C,2025-08-31,2025-09-10,100,Active
+ASN249,Python Functions,Complete all exercises.,SUB012,TCH005,CLS07C,2025-09-12,2025-09-15,50,Active
+ASN250,Essay on Climate Change,Complete all exercises.,SUB018,TCH050,CLS03B,2025-09-30,2025-10-08,20,Active
+ASN251,Indian Freedom Movement,Complete all exercises.,SUB015,TCH049,CLS07B,2025-08-19,2025-08-25,20,Active
+ASN252,Quadratic Equations Practice,Complete all exercises.,SUB014,TCH048,CLS07B,2025-08-09,2025-08-16,50,Active
+ASN253,Indian Freedom Movement,Complete all exercises.,SUB019,TCH058,CLS10C,2025-09-01,2025-09-05,100,Active
+ASN254,Human Digestive System,Complete all exercises.,SUB021,TCH023,CLS03B,2025-08-18,2025-08-24,100,Active
+ASN255,Essay on Climate Change,Complete all exercises.,SUB028,TCH016,CLS01B,2025-09-11,2025-09-21,20,Active
+ASN256,Quadratic Equations Practice,Complete all exercises.,SUB003,TCH003,CLS02C,2025-08-03,2025-08-10,100,Active
+ASN257,Essay on Climate Change,Complete all exercises.,SUB027,TCH035,CLS11C,2025-08-05,2025-08-09,20,Active
+ASN258,Chemical Reactions,Complete all exercises.,SUB022,TCH006,CLS10A,2025-08-12,2025-08-20,100,Active
+ASN259,Essay on Climate Change,Complete all exercises.,SUB029,TCH004,CLS03B,2025-08-26,2025-08-31,50,Active
+ASN260,Indian Freedom Movement,Complete all exercises.,SUB021,TCH026,CLS01A,2025-08-10,2025-08-19,20,Active
+ASN261,Python Functions,Complete all exercises.,SUB005,TCH051,CLS04C,2025-08-08,2025-08-14,20,Active
+ASN262,Human Digestive System,Complete all exercises.,SUB009,TCH023,CLS02C,2025-09-27,2025-10-01,100,Active
+ASN263,Indian Freedom Movement,Complete all exercises.,SUB012,TCH053,CLS10B,2025-08-23,2025-09-01,50,Active
+ASN264,Indian Freedom Movement,Complete all exercises.,SUB013,TCH045,CLS05C,2025-09-25,2025-09-28,100,Active
+ASN265,Essay on Climate Change,Complete all exercises.,SUB015,TCH028,CLS08C,2025-08-18,2025-08-24,20,Active
+ASN266,Indian Freedom Movement,Complete all exercises.,SUB022,TCH024,CLS03B,2025-08-17,2025-08-21,20,Active
+ASN267,Chemical Reactions,Complete all exercises.,SUB029,TCH042,CLS07C,2025-08-06,2025-08-10,20,Active
+ASN268,Indian Freedom Movement,Complete all exercises.,SUB017,TCH046,CLS05A,2025-09-05,2025-09-10,100,Active
+ASN269,Quadratic Equations Practice,Complete all exercises.,SUB010,TCH016,CLS07C,2025-09-30,2025-10-07,20,Active
+ASN270,Quadratic Equations Practice,Complete all exercises.,SUB008,TCH021,CLS06B,2025-08-02,2025-08-05,100,Active
+ASN271,Quadratic Equations Practice,Complete all exercises.,SUB025,TCH040,CLS11B,2025-08-27,2025-09-02,50,Active
+ASN272,Human Digestive System,Complete all exercises.,SUB010,TCH048,CLS01B,2025-09-05,2025-09-08,20,Active
+ASN273,Indian Freedom Movement,Complete all exercises.,SUB022,TCH025,CLS03C,2025-08-22,2025-08-31,100,Active
+ASN274,Quadratic Equations Practice,Complete all exercises.,SUB009,TCH047,CLS07A,2025-08-11,2025-08-19,100,Active
+ASN275,Indian Freedom Movement,Complete all exercises.,SUB020,TCH041,CLS01A,2025-09-12,2025-09-21,100,Active
+ASN276,Chemical Reactions,Complete all exercises.,SUB029,TCH008,CLS02C,2025-08-16,2025-08-22,50,Active
+ASN277,Indian Freedom Movement,Complete all exercises.,SUB010,TCH016,CLS08A,2025-09-29,2025-10-02,50,Active
+ASN278,Indian Freedom Movement,Complete all exercises.,SUB026,TCH020,CLS04C,2025-08-30,2025-09-07,50,Active
+ASN279,Python Functions,Complete all exercises.,SUB023,TCH006,CLS02B,2025-08-02,2025-08-12,100,Active
+ASN280,Indian Freedom Movement,Complete all exercises.,SUB007,TCH050,CLS02B,2025-09-26,2025-10-02,100,Active
+ASN281,Human Digestive System,Complete all exercises.,SUB010,TCH001,CLS06A,2025-09-24,2025-10-03,50,Active
+ASN282,Indian Freedom Movement,Complete all exercises.,SUB025,TCH032,CLS02B,2025-09-02,2025-09-05,100,Active
+ASN283,Quadratic Equations Practice,Complete all exercises.,SUB014,TCH003,CLS07A,2025-08-03,2025-08-11,50,Active
+ASN284,Chemical Reactions,Complete all exercises.,SUB023,TCH047,CLS01B,2025-09-18,2025-09-24,100,Active
+ASN285,Essay on Climate Change,Complete all exercises.,SUB004,TCH037,CLS01A,2025-08-27,2025-09-06,20,Active
+ASN286,Indian Freedom Movement,Complete all exercises.,SUB023,TCH034,CLS11C,2025-08-25,2025-08-30,20,Active
+ASN287,Chemical Reactions,Complete all exercises.,SUB005,TCH026,CLS01B,2025-08-03,2025-08-09,20,Active
+ASN288,Python Functions,Complete all exercises.,SUB021,TCH007,CLS07B,2025-08-02,2025-08-10,50,Active
+ASN289,Python Functions,Complete all exercises.,SUB008,TCH048,CLS04A,2025-08-22,2025-08-25,50,Active
+ASN290,Chemical Reactions,Complete all exercises.,SUB024,TCH042,CLS08A,2025-08-22,2025-08-30,50,Active
+ASN291,Essay on Climate Change,Complete all exercises.,SUB023,TCH025,CLS04A,2025-09-17,2025-09-26,50,Active
+ASN292,Essay on Climate Change,Complete all exercises.,SUB027,TCH041,CLS10C,2025-09-13,2025-09-19,20,Active
+ASN293,Chemical Reactions,Complete all exercises.,SUB001,TCH017,CLS08B,2025-09-09,2025-09-12,100,Active
+ASN294,Python Functions,Complete all exercises.,SUB030,TCH033,CLS07A,2025-08-13,2025-08-22,20,Active
+ASN295,Indian Freedom Movement,Complete all exercises.,SUB003,TCH015,CLS04A,2025-08-05,2025-08-15,20,Active
+ASN296,Python Functions,Complete all exercises.,SUB015,TCH051,CLS03A,2025-09-03,2025-09-13,100,Active
+ASN297,Python Functions,Complete all exercises.,SUB025,TCH038,CLS12C,2025-09-25,2025-10-03,20,Active
+ASN298,Essay on Climate Change,Complete all exercises.,SUB022,TCH025,CLS09B,2025-08-13,2025-08-16,50,Active
+ASN299,Essay on Climate Change,Complete all exercises.,SUB018,TCH030,CLS01A,2025-09-18,2025-09-22,20,Active
+ASN300,Quadratic Equations Practice,Complete all exercises.,SUB025,TCH008,CLS10B,2025-08-25,2025-08-29,100,Active
+ASN301,Indian Freedom Movement,Complete all exercises.,SUB020,TCH005,CLS04C,2025-09-12,2025-09-15,100,Active
+ASN302,Python Functions,Complete all exercises.,SUB024,TCH010,CLS10B,2025-08-14,2025-08-22,100,Active
+ASN303,Chemical Reactions,Complete all exercises.,SUB020,TCH015,CLS09C,2025-08-08,2025-08-11,100,Active
+ASN304,Human Digestive System,Complete all exercises.,SUB030,TCH053,CLS04C,2025-08-02,2025-08-06,50,Active
+ASN305,Indian Freedom Movement,Complete all exercises.,SUB017,TCH037,CLS05A,2025-09-30,2025-10-07,20,Active
+ASN306,Chemical Reactions,Complete all exercises.,SUB025,TCH041,CLS07B,2025-08-25,2025-09-04,20,Active
+ASN307,Indian Freedom Movement,Complete all exercises.,SUB004,TCH015,CLS12B,2025-08-05,2025-08-15,50,Active
+ASN308,Indian Freedom Movement,Complete all exercises.,SUB018,TCH003,CLS01C,2025-09-14,2025-09-20,100,Active
+ASN309,Quadratic Equations Practice,Complete all exercises.,SUB020,TCH059,CLS10A,2025-09-13,2025-09-17,20,Active
+ASN310,Python Functions,Complete all exercises.,SUB019,TCH005,CLS05A,2025-08-01,2025-08-09,50,Active
+ASN311,Indian Freedom Movement,Complete all exercises.,SUB030,TCH020,CLS04B,2025-08-08,2025-08-16,100,Active
+ASN312,Python Functions,Complete all exercises.,SUB014,TCH045,CLS12B,2025-09-20,2025-09-26,20,Active
+ASN313,Essay on Climate Change,Complete all exercises.,SUB001,TCH020,CLS01B,2025-09-24,2025-09-29,50,Active
+ASN314,Quadratic Equations Practice,Complete all exercises.,SUB029,TCH040,CLS01A,2025-09-22,2025-09-27,100,Active
+ASN315,Indian Freedom Movement,Complete all exercises.,SUB007,TCH022,CLS04B,2025-08-07,2025-08-13,100,Active
+ASN316,Python Functions,Complete all exercises.,SUB020,TCH029,CLS04B,2025-09-21,2025-09-26,50,Active
+ASN317,Human Digestive System,Complete all exercises.,SUB005,TCH016,CLS05B,2025-09-22,2025-10-01,20,Active
+ASN318,Quadratic Equations Practice,Complete all exercises.,SUB008,TCH021,CLS08A,2025-09-02,2025-09-08,20,Active
+ASN319,Indian Freedom Movement,Complete all exercises.,SUB018,TCH019,CLS05A,2025-08-21,2025-08-25,100,Active
+ASN320,Chemical Reactions,Complete all exercises.,SUB017,TCH011,CLS09C,2025-09-28,2025-10-04,100,Active
+ASN321,Indian Freedom Movement,Complete all exercises.,SUB002,TCH020,CLS05A,2025-09-26,2025-10-03,100,Active
+ASN322,Chemical Reactions,Complete all exercises.,SUB014,TCH059,CLS05C,2025-08-28,2025-09-02,50,Active
+ASN323,Chemical Reactions,Complete all exercises.,SUB029,TCH016,CLS01C,2025-08-26,2025-08-31,50,Active
+ASN324,Quadratic Equations Practice,Complete all exercises.,SUB024,TCH050,CLS12B,2025-08-14,2025-08-21,50,Active
+ASN325,Human Digestive System,Complete all exercises.,SUB002,TCH028,CLS10A,2025-09-03,2025-09-09,20,Active
+ASN326,Indian Freedom Movement,Complete all exercises.,SUB018,TCH007,CLS06C,2025-09-25,2025-10-03,50,Active
+ASN327,Chemical Reactions,Complete all exercises.,SUB001,TCH051,CLS04C,2025-09-28,2025-10-08,100,Active
+ASN328,Quadratic Equations Practice,Complete all exercises.,SUB023,TCH038,CLS08B,2025-08-06,2025-08-16,20,Active
+ASN329,Indian Freedom Movement,Complete all exercises.,SUB002,TCH005,CLS10C,2025-09-30,2025-10-07,20,Active
+ASN330,Indian Freedom Movement,Complete all exercises.,SUB007,TCH035,CLS06C,2025-08-22,2025-09-01,100,Active
+ASN331,Chemical Reactions,Complete all exercises.,SUB026,TCH032,CLS07C,2025-08-28,2025-09-02,50,Active
+ASN332,Human Digestive System,Complete all exercises.,SUB022,TCH049,CLS04B,2025-08-12,2025-08-19,50,Active
+ASN333,Quadratic Equations Practice,Complete all exercises.,SUB030,TCH030,CLS11A,2025-09-28,2025-10-01,100,Active
+ASN334,Essay on Climate Change,Complete all exercises.,SUB011,TCH037,CLS07C,2025-08-27,2025-08-30,100,Active
+ASN335,Python Functions,Complete all exercises.,SUB014,TCH052,CLS05C,2025-08-13,2025-08-22,50,Active
+ASN336,Chemical Reactions,Complete all exercises.,SUB020,TCH054,CLS06B,2025-08-26,2025-09-03,100,Active
+ASN337,Human Digestive System,Complete all exercises.,SUB027,TCH057,CLS01C,2025-09-05,2025-09-09,20,Active
+ASN338,Quadratic Equations Practice,Complete all exercises.,SUB005,TCH015,CLS06C,2025-08-11,2025-08-19,100,Active
+ASN339,Indian Freedom Movement,Complete all exercises.,SUB028,TCH034,CLS02C,2025-09-27,2025-10-05,20,Active
+ASN340,Human Digestive System,Complete all exercises.,SUB012,TCH030,CLS08B,2025-08-17,2025-08-25,20,Active
+ASN341,Human Digestive System,Complete all exercises.,SUB025,TCH029,CLS07C,2025-08-22,2025-09-01,20,Active
+ASN342,Quadratic Equations Practice,Complete all exercises.,SUB009,TCH021,CLS04A,2025-08-14,2025-08-18,100,Active
+ASN343,Indian Freedom Movement,Complete all exercises.,SUB028,TCH019,CLS09A,2025-08-26,2025-09-04,50,Active
+ASN344,Chemical Reactions,Complete all exercises.,SUB010,TCH029,CLS06C,2025-08-21,2025-08-31,100,Active
+ASN345,Indian Freedom Movement,Complete all exercises.,SUB005,TCH031,CLS10A,2025-09-28,2025-10-06,20,Active
+ASN346,Indian Freedom Movement,Complete all exercises.,SUB024,TCH034,CLS04C,2025-09-02,2025-09-07,50,Active
+ASN347,Essay on Climate Change,Complete all exercises.,SUB003,TCH060,CLS09B,2025-08-06,2025-08-16,50,Active
+ASN348,Human Digestive System,Complete all exercises.,SUB024,TCH058,CLS02A,2025-08-26,2025-08-30,20,Active
+ASN349,Chemical Reactions,Complete all exercises.,SUB023,TCH060,CLS09C,2025-09-17,2025-09-22,100,Active
+ASN350,Indian Freedom Movement,Complete all exercises.,SUB003,TCH003,CLS07C,2025-08-27,2025-09-02,100,Active
+ASN351,Chemical Reactions,Complete all exercises.,SUB030,TCH015,CLS10A,2025-08-19,2025-08-28,100,Active
+ASN352,Quadratic Equations Practice,Complete all exercises.,SUB025,TCH041,CLS01A,2025-09-05,2025-09-10,100,Active
+ASN353,Human Digestive System,Complete all exercises.,SUB009,TCH035,CLS09A,2025-08-01,2025-08-10,100,Active
+ASN354,Essay on Climate Change,Complete all exercises.,SUB029,TCH058,CLS02A,2025-08-04,2025-08-08,20,Active
+ASN355,Python Functions,Complete all exercises.,SUB014,TCH001,CLS02A,2025-09-02,2025-09-08,50,Active
+ASN356,Indian Freedom Movement,Complete all exercises.,SUB020,TCH007,CLS08A,2025-09-22,2025-09-27,50,Active
+ASN357,Quadratic Equations Practice,Complete all exercises.,SUB010,TCH034,CLS03C,2025-09-17,2025-09-26,50,Active
+ASN358,Quadratic Equations Practice,Complete all exercises.,SUB025,TCH027,CLS05B,2025-08-13,2025-08-16,50,Active
+ASN359,Essay on Climate Change,Complete all exercises.,SUB016,TCH029,CLS05A,2025-09-07,2025-09-12,50,Active
+ASN360,Human Digestive System,Complete all exercises.,SUB001,TCH052,CLS02A,2025-09-17,2025-09-27,100,Active
+ASN361,Indian Freedom Movement,Complete all exercises.,SUB009,TCH013,CLS01C,2025-09-20,2025-09-27,20,Active
+ASN362,Human Digestive System,Complete all exercises.,SUB026,TCH015,CLS03C,2025-09-18,2025-09-26,50,Active
+ASN363,Human Digestive System,Complete all exercises.,SUB025,TCH054,CLS12A,2025-08-22,2025-09-01,100,Active
+ASN364,Human Digestive System,Complete all exercises.,SUB027,TCH010,CLS06C,2025-08-09,2025-08-17,50,Active
+ASN365,Human Digestive System,Complete all exercises.,SUB013,TCH050,CLS01B,2025-08-02,2025-08-11,20,Active
+ASN366,Python Functions,Complete all exercises.,SUB027,TCH005,CLS01C,2025-09-05,2025-09-14,100,Active
+ASN367,Human Digestive System,Complete all exercises.,SUB005,TCH042,CLS04A,2025-09-11,2025-09-16,20,Active
+ASN368,Human Digestive System,Complete all exercises.,SUB005,TCH038,CLS11B,2025-09-16,2025-09-25,100,Active
+ASN369,Essay on Climate Change,Complete all exercises.,SUB016,TCH044,CLS10A,2025-09-11,2025-09-20,50,Active
+ASN370,Chemical Reactions,Complete all exercises.,SUB026,TCH006,CLS09A,2025-08-07,2025-08-15,20,Active
+ASN371,Essay on Climate Change,Complete all exercises.,SUB012,TCH018,CLS06B,2025-09-07,2025-09-16,20,Active
+ASN372,Chemical Reactions,Complete all exercises.,SUB023,TCH047,CLS05C,2025-08-14,2025-08-21,50,Active
+ASN373,Quadratic Equations Practice,Complete all exercises.,SUB010,TCH059,CLS02A,2025-09-09,2025-09-19,50,Active
+ASN374,Indian Freedom Movement,Complete all exercises.,SUB005,TCH032,CLS11C,2025-09-24,2025-10-02,50,Active
+ASN375,Human Digestive System,Complete all exercises.,SUB026,TCH039,CLS10A,2025-09-07,2025-09-12,50,Active
+ASN376,Chemical Reactions,Complete all exercises.,SUB024,TCH039,CLS06A,2025-08-15,2025-08-22,20,Active
+ASN377,Chemical Reactions,Complete all exercises.,SUB029,TCH060,CLS01A,2025-09-02,2025-09-05,100,Active
+ASN378,Python Functions,Complete all exercises.,SUB016,TCH054,CLS06B,2025-09-28,2025-10-04,50,Active
+ASN379,Chemical Reactions,Complete all exercises.,SUB011,TCH023,CLS01B,2025-08-11,2025-08-16,20,Active
+ASN380,Chemical Reactions,Complete all exercises.,SUB019,TCH002,CLS10B,2025-08-31,2025-09-09,20,Active
+ASN381,Chemical Reactions,Complete all exercises.,SUB025,TCH046,CLS09A,2025-08-06,2025-08-13,20,Active
+ASN382,Indian Freedom Movement,Complete all exercises.,SUB010,TCH007,CLS05A,2025-08-31,2025-09-09,100,Active
+ASN383,Python Functions,Complete all exercises.,SUB027,TCH017,CLS02A,2025-09-07,2025-09-13,100,Active
+ASN384,Essay on Climate Change,Complete all exercises.,SUB001,TCH031,CLS09C,2025-08-08,2025-08-12,100,Active
+ASN385,Python Functions,Complete all exercises.,SUB016,TCH024,CLS09A,2025-08-21,2025-08-28,100,Active
+ASN386,Indian Freedom Movement,Complete all exercises.,SUB003,TCH031,CLS03A,2025-08-28,2025-09-06,100,Active
+ASN387,Quadratic Equations Practice,Complete all exercises.,SUB026,TCH057,CLS02B,2025-09-06,2025-09-13,100,Active
+ASN388,Chemical Reactions,Complete all exercises.,SUB001,TCH057,CLS11A,2025-09-17,2025-09-20,20,Active
+ASN389,Indian Freedom Movement,Complete all exercises.,SUB014,TCH004,CLS07A,2025-09-21,2025-09-26,20,Active
+ASN390,Chemical Reactions,Complete all exercises.,SUB010,TCH042,CLS03A,2025-09-30,2025-10-03,100,Active
+ASN391,Essay on Climate Change,Complete all exercises.,SUB018,TCH057,CLS03C,2025-08-02,2025-08-05,20,Active
+ASN392,Python Functions,Complete all exercises.,SUB016,TCH036,CLS09A,2025-09-28,2025-10-04,50,Active
+ASN393,Quadratic Equations Practice,Complete all exercises.,SUB023,TCH028,CLS11C,2025-08-18,2025-08-26,100,Active
+ASN394,Human Digestive System,Complete all exercises.,SUB017,TCH055,CLS07C,2025-08-12,2025-08-16,20,Active
+ASN395,Python Functions,Complete all exercises.,SUB021,TCH055,CLS05C,2025-08-08,2025-08-16,20,Active
+ASN396,Indian Freedom Movement,Complete all exercises.,SUB015,TCH026,CLS06C,2025-08-25,2025-08-28,20,Active
+ASN397,Chemical Reactions,Complete all exercises.,SUB009,TCH031,CLS12C,2025-08-29,2025-09-05,100,Active
+ASN398,Essay on Climate Change,Complete all exercises.,SUB015,TCH052,CLS07A,2025-09-10,2025-09-20,50,Active
+ASN399,Indian Freedom Movement,Complete all exercises.,SUB029,TCH045,CLS01C,2025-09-01,2025-09-09,20,Active
+ASN400,Chemical Reactions,Complete all exercises.,SUB011,TCH041,CLS04C,2025-09-16,2025-09-19,20,Active
+ASN401,Human Digestive System,Complete all exercises.,SUB025,TCH004,CLS05C,2025-08-17,2025-08-25,100,Active
+ASN402,Python Functions,Complete all exercises.,SUB013,TCH031,CLS06B,2025-09-26,2025-10-06,20,Active
+ASN403,Human Digestive System,Complete all exercises.,SUB027,TCH010,CLS03A,2025-08-21,2025-08-29,20,Active
+ASN404,Chemical Reactions,Complete all exercises.,SUB007,TCH012,CLS02C,2025-08-06,2025-08-16,50,Active
+ASN405,Quadratic Equations Practice,Complete all exercises.,SUB028,TCH036,CLS10A,2025-09-02,2025-09-06,20,Active
+ASN406,Essay on Climate Change,Complete all exercises.,SUB030,TCH029,CLS05C,2025-08-23,2025-09-01,100,Active
+ASN407,Quadratic Equations Practice,Complete all exercises.,SUB017,TCH008,CLS11A,2025-09-20,2025-09-24,100,Active
+ASN408,Human Digestive System,Complete all exercises.,SUB001,TCH034,CLS03A,2025-08-16,2025-08-20,100,Active
+ASN409,Chemical Reactions,Complete all exercises.,SUB012,TCH027,CLS03A,2025-09-04,2025-09-10,50,Active
+ASN410,Indian Freedom Movement,Complete all exercises.,SUB014,TCH018,CLS03C,2025-09-22,2025-09-30,50,Active
+ASN411,Chemical Reactions,Complete all exercises.,SUB010,TCH001,CLS07A,2025-08-14,2025-08-22,100,Active
+ASN412,Quadratic Equations Practice,Complete all exercises.,SUB006,TCH017,CLS07B,2025-08-19,2025-08-23,100,Active
+ASN413,Quadratic Equations Practice,Complete all exercises.,SUB018,TCH060,CLS04A,2025-09-15,2025-09-25,50,Active
+ASN414,Python Functions,Complete all exercises.,SUB006,TCH034,CLS02A,2025-08-19,2025-08-29,100,Active
+ASN415,Human Digestive System,Complete all exercises.,SUB024,TCH050,CLS11C,2025-08-04,2025-08-11,20,Active
+ASN416,Chemical Reactions,Complete all exercises.,SUB004,TCH036,CLS08C,2025-08-16,2025-08-21,20,Active
+ASN417,Indian Freedom Movement,Complete all exercises.,SUB010,TCH022,CLS08A,2025-08-20,2025-08-26,50,Active
+ASN418,Indian Freedom Movement,Complete all exercises.,SUB006,TCH009,CLS09C,2025-08-24,2025-08-27,20,Active
+ASN419,Chemical Reactions,Complete all exercises.,SUB022,TCH048,CLS03C,2025-08-18,2025-08-27,100,Active
+ASN420,Quadratic Equations Practice,Complete all exercises.,SUB021,TCH003,CLS03C,2025-09-20,2025-09-26,100,Active
+ASN421,Indian Freedom Movement,Complete all exercises.,SUB030,TCH060,CLS12C,2025-08-25,2025-09-04,20,Active
+ASN422,Python Functions,Complete all exercises.,SUB011,TCH024,CLS11B,2025-09-06,2025-09-13,100,Active
+ASN423,Indian Freedom Movement,Complete all exercises.,SUB018,TCH010,CLS09B,2025-09-04,2025-09-10,50,Active
+ASN424,Python Functions,Complete all exercises.,SUB023,TCH013,CLS04C,2025-08-06,2025-08-11,20,Active
+ASN425,Indian Freedom Movement,Complete all exercises.,SUB018,TCH002,CLS12C,2025-09-09,2025-09-17,20,Active
+ASN426,Python Functions,Complete all exercises.,SUB003,TCH050,CLS05C,2025-09-03,2025-09-11,100,Active
+ASN427,Quadratic Equations Practice,Complete all exercises.,SUB007,TCH058,CLS04A,2025-09-15,2025-09-24,20,Active
+ASN428,Python Functions,Complete all exercises.,SUB026,TCH026,CLS06C,2025-09-16,2025-09-22,20,Active
+ASN429,Human Digestive System,Complete all exercises.,SUB025,TCH049,CLS10A,2025-09-07,2025-09-13,50,Active
+ASN430,Chemical Reactions,Complete all exercises.,SUB030,TCH051,CLS01B,2025-09-23,2025-10-02,20,Active
+ASN431,Chemical Reactions,Complete all exercises.,SUB018,TCH056,CLS05B,2025-09-09,2025-09-13,20,Active
+ASN432,Indian Freedom Movement,Complete all exercises.,SUB014,TCH004,CLS02B,2025-09-01,2025-09-06,50,Active
+ASN433,Indian Freedom Movement,Complete all exercises.,SUB007,TCH006,CLS12B,2025-08-22,2025-08-29,50,Active
+ASN434,Chemical Reactions,Complete all exercises.,SUB011,TCH024,CLS08C,2025-09-18,2025-09-27,20,Active
+ASN435,Essay on Climate Change,Complete all exercises.,SUB017,TCH034,CLS11B,2025-08-27,2025-09-05,50,Active
+ASN436,Chemical Reactions,Complete all exercises.,SUB007,TCH060,CLS04C,2025-08-08,2025-08-17,100,Active
+ASN437,Chemical Reactions,Complete all exercises.,SUB024,TCH005,CLS06A,2025-08-22,2025-08-31,100,Active
+ASN438,Human Digestive System,Complete all exercises.,SUB008,TCH024,CLS11A,2025-08-19,2025-08-27,20,Active
+ASN439,Human Digestive System,Complete all exercises.,SUB002,TCH018,CLS08C,2025-09-16,2025-09-19,50,Active
+ASN440,Human Digestive System,Complete all exercises.,SUB001,TCH019,CLS10C,2025-09-29,2025-10-03,20,Active
+ASN441,Essay on Climate Change,Complete all exercises.,SUB029,TCH021,CLS04B,2025-09-11,2025-09-14,100,Active
+ASN442,Python Functions,Complete all exercises.,SUB021,TCH022,CLS03B,2025-08-01,2025-08-04,20,Active
+ASN443,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH059,CLS10A,2025-09-13,2025-09-16,100,Active
+ASN444,Human Digestive System,Complete all exercises.,SUB011,TCH007,CLS01C,2025-09-11,2025-09-18,20,Active
+ASN445,Indian Freedom Movement,Complete all exercises.,SUB030,TCH008,CLS04A,2025-08-19,2025-08-23,50,Active
+ASN446,Chemical Reactions,Complete all exercises.,SUB019,TCH054,CLS04B,2025-09-15,2025-09-25,100,Active
+ASN447,Human Digestive System,Complete all exercises.,SUB012,TCH026,CLS03C,2025-08-17,2025-08-22,100,Active
+ASN448,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH012,CLS03A,2025-09-15,2025-09-18,100,Active
+ASN449,Python Functions,Complete all exercises.,SUB014,TCH049,CLS06A,2025-08-13,2025-08-21,100,Active
+ASN450,Chemical Reactions,Complete all exercises.,SUB014,TCH009,CLS05B,2025-08-17,2025-08-23,20,Active
+ASN451,Human Digestive System,Complete all exercises.,SUB030,TCH025,CLS04A,2025-09-24,2025-10-04,20,Active
+ASN452,Essay on Climate Change,Complete all exercises.,SUB001,TCH009,CLS02B,2025-09-03,2025-09-11,100,Active
+ASN453,Indian Freedom Movement,Complete all exercises.,SUB024,TCH009,CLS02A,2025-08-30,2025-09-05,20,Active
+ASN454,Python Functions,Complete all exercises.,SUB029,TCH039,CLS06B,2025-09-13,2025-09-19,20,Active
+ASN455,Chemical Reactions,Complete all exercises.,SUB028,TCH008,CLS10C,2025-09-20,2025-09-25,50,Active
+ASN456,Chemical Reactions,Complete all exercises.,SUB014,TCH053,CLS01C,2025-09-27,2025-10-03,20,Active
+ASN457,Quadratic Equations Practice,Complete all exercises.,SUB005,TCH041,CLS11B,2025-08-01,2025-08-10,20,Active
+ASN458,Quadratic Equations Practice,Complete all exercises.,SUB001,TCH038,CLS08C,2025-08-17,2025-08-27,100,Active
+ASN459,Python Functions,Complete all exercises.,SUB020,TCH030,CLS09B,2025-08-11,2025-08-18,100,Active
+ASN460,Indian Freedom Movement,Complete all exercises.,SUB022,TCH055,CLS09B,2025-09-01,2025-09-05,20,Active
+ASN461,Human Digestive System,Complete all exercises.,SUB007,TCH036,CLS04A,2025-08-04,2025-08-11,20,Active
+ASN462,Indian Freedom Movement,Complete all exercises.,SUB013,TCH040,CLS07A,2025-08-14,2025-08-22,20,Active
+ASN463,Human Digestive System,Complete all exercises.,SUB015,TCH025,CLS10C,2025-08-28,2025-09-07,50,Active
+ASN464,Human Digestive System,Complete all exercises.,SUB030,TCH031,CLS02A,2025-09-29,2025-10-05,100,Active
+ASN465,Human Digestive System,Complete all exercises.,SUB016,TCH022,CLS09A,2025-09-22,2025-10-01,100,Active
+ASN466,Chemical Reactions,Complete all exercises.,SUB014,TCH047,CLS07C,2025-08-26,2025-09-01,100,Active
+ASN467,Human Digestive System,Complete all exercises.,SUB010,TCH023,CLS04A,2025-09-29,2025-10-07,50,Active
+ASN468,Python Functions,Complete all exercises.,SUB026,TCH019,CLS05B,2025-09-07,2025-09-15,100,Active
+ASN469,Indian Freedom Movement,Complete all exercises.,SUB025,TCH024,CLS06A,2025-08-28,2025-09-03,100,Active
+ASN470,Human Digestive System,Complete all exercises.,SUB030,TCH027,CLS07C,2025-09-19,2025-09-25,20,Active
+ASN471,Indian Freedom Movement,Complete all exercises.,SUB030,TCH019,CLS08C,2025-09-05,2025-09-10,20,Active
+ASN472,Chemical Reactions,Complete all exercises.,SUB009,TCH059,CLS04A,2025-09-13,2025-09-19,50,Active
+ASN473,Human Digestive System,Complete all exercises.,SUB004,TCH017,CLS12B,2025-08-08,2025-08-18,20,Active
+ASN474,Python Functions,Complete all exercises.,SUB020,TCH045,CLS11C,2025-09-25,2025-09-30,20,Active
+ASN475,Essay on Climate Change,Complete all exercises.,SUB030,TCH038,CLS11B,2025-09-13,2025-09-23,50,Active
+ASN476,Essay on Climate Change,Complete all exercises.,SUB006,TCH031,CLS08C,2025-09-07,2025-09-11,50,Active
+ASN477,Indian Freedom Movement,Complete all exercises.,SUB004,TCH002,CLS08C,2025-09-03,2025-09-11,50,Active
+ASN478,Chemical Reactions,Complete all exercises.,SUB004,TCH005,CLS07A,2025-09-11,2025-09-16,50,Active
+ASN479,Chemical Reactions,Complete all exercises.,SUB030,TCH052,CLS11B,2025-09-27,2025-10-06,100,Active
+ASN480,Quadratic Equations Practice,Complete all exercises.,SUB005,TCH010,CLS07C,2025-08-22,2025-08-30,50,Active
+ASN481,Indian Freedom Movement,Complete all exercises.,SUB029,TCH029,CLS10C,2025-09-28,2025-10-08,20,Active
+ASN482,Chemical Reactions,Complete all exercises.,SUB001,TCH034,CLS11C,2025-09-17,2025-09-27,100,Active
+ASN483,Quadratic Equations Practice,Complete all exercises.,SUB006,TCH025,CLS06A,2025-09-07,2025-09-16,50,Active
+ASN484,Essay on Climate Change,Complete all exercises.,SUB004,TCH016,CLS02A,2025-08-30,2025-09-03,20,Active
+ASN485,Indian Freedom Movement,Complete all exercises.,SUB021,TCH056,CLS03A,2025-08-04,2025-08-08,50,Active
+ASN486,Essay on Climate Change,Complete all exercises.,SUB017,TCH030,CLS03C,2025-08-24,2025-08-28,100,Active
+ASN487,Human Digestive System,Complete all exercises.,SUB023,TCH031,CLS08C,2025-08-19,2025-08-25,20,Active
+ASN488,Indian Freedom Movement,Complete all exercises.,SUB003,TCH030,CLS12C,2025-08-25,2025-09-04,100,Active
+ASN489,Quadratic Equations Practice,Complete all exercises.,SUB023,TCH004,CLS03B,2025-09-17,2025-09-23,50,Active
+ASN490,Chemical Reactions,Complete all exercises.,SUB030,TCH051,CLS07A,2025-09-13,2025-09-18,20,Active
+ASN491,Human Digestive System,Complete all exercises.,SUB020,TCH010,CLS06B,2025-08-04,2025-08-14,100,Active
+ASN492,Python Functions,Complete all exercises.,SUB008,TCH037,CLS08B,2025-08-24,2025-08-29,20,Active
+ASN493,Chemical Reactions,Complete all exercises.,SUB008,TCH042,CLS12A,2025-09-14,2025-09-24,20,Active
+ASN494,Human Digestive System,Complete all exercises.,SUB016,TCH028,CLS01C,2025-08-12,2025-08-19,100,Active
+ASN495,Indian Freedom Movement,Complete all exercises.,SUB030,TCH017,CLS02B,2025-08-25,2025-08-28,20,Active
+ASN496,Indian Freedom Movement,Complete all exercises.,SUB029,TCH003,CLS06B,2025-08-07,2025-08-16,100,Active
+ASN497,Human Digestive System,Complete all exercises.,SUB011,TCH042,CLS12C,2025-09-24,2025-10-03,100,Active
+ASN498,Essay on Climate Change,Complete all exercises.,SUB027,TCH016,CLS05A,2025-09-14,2025-09-20,50,Active
+ASN499,Indian Freedom Movement,Complete all exercises.,SUB026,TCH044,CLS07C,2025-08-23,2025-08-29,100,Active

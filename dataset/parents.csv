@@ -1,0 +1,351 @@
+parent_id,parent_name,relationship,email,phone,notification_preference,occupation,status,student_ids
+PAR001,Vivaan Chowdhury,Mother,parent1@example.com,9489808958,Email,Business,Active,STU248|STU455
+PAR002,Kiara Sengupta,Mother,parent2@example.com,9975073389,SMS,Doctor,Active,STU157
+PAR003,Aditya Ghosh,Mother,parent3@example.com,9071284296,Email,Govt Service,Active,STU133|STU135|STU331
+PAR004,Aarav Sengupta,Father,parent4@example.com,9100586710,All,Private Sector,Active,STU175|STU198
+PAR005,Sai Chatterjee,Mother,parent5@example.com,9124433816,SMS,Engineer,Active,STU072|STU313
+PAR006,Aditya Chatterjee,Father,parent6@example.com,9855584383,Email,Business,Active,STU015
+PAR007,Saanvi Verma,Guardian,parent7@example.com,9861855842,Email,Govt Service,Active,STU070|STU442
+PAR008,Vivaan Banerjee,Father,parent8@example.com,9603922847,WhatsApp,Private Sector,Active,STU031|STU137|STU183|STU200|STU237
+PAR009,Aditya Kumar,Father,parent9@example.com,9695563328,SMS,Govt Service,Active,STU109|STU383|STU439|STU474
+PAR010,Vihaan Sengupta,Father,parent10@example.com,9860100159,WhatsApp,Govt Service,Active,STU231
+PAR011,Saanvi Sengupta,Father,parent11@example.com,9366980602,All,Private Sector,Active,STU216
+PAR012,Vivaan Verma,Mother,parent12@example.com,9217216519,WhatsApp,Govt Service,Active,STU129|STU230
+PAR013,Shaurya Singh,Father,parent13@example.com,9024350226,SMS,Engineer,Active,
+PAR014,Rahul Bose,Mother,parent14@example.com,9041443514,Email,Engineer,Active,STU391
+PAR015,Ananya Mukherjee,Mother,parent15@example.com,9148106650,All,Private Sector,Active,
+PAR016,Kiara Bose,Guardian,parent16@example.com,9877623318,All,Engineer,Active,STU059|STU228|STU472
+PAR017,Aanya Chatterjee,Father,parent17@example.com,9653043094,Email,Govt Service,Active,STU048
+PAR018,Sai Ghosh,Mother,parent18@example.com,9899497982,Email,Govt Service,Active,STU047|STU155|STU427
+PAR019,Ayaan Verma,Mother,parent19@example.com,9355605059,Email,Engineer,Active,STU201|STU367
+PAR020,Atharv Roy,Guardian,parent20@example.com,9484995388,SMS,Teacher,Active,
+PAR021,Vihaan Gupta,Father,parent21@example.com,9874031734,All,Doctor,Active,STU009
+PAR022,Krishna Banerjee,Father,parent22@example.com,9201756067,SMS,Business,Active,STU029|STU291
+PAR023,Riya Sengupta,Mother,parent23@example.com,9837210851,WhatsApp,Govt Service,Active,STU159
+PAR024,Ananya Banerjee,Father,parent24@example.com,9334331477,WhatsApp,Private Sector,Active,STU276|STU327
+PAR025,Reyansh Banerjee,Father,parent25@example.com,9755431561,WhatsApp,Teacher,Active,STU045|STU338|STU433
+PAR026,Priya Bose,Mother,parent26@example.com,9472139774,All,Private Sector,Active,
+PAR027,Aarav Gupta,Father,parent27@example.com,9771688099,SMS,Private Sector,Active,STU156
+PAR028,Rahul Singh,Father,parent28@example.com,9083408809,WhatsApp,Govt Service,Active,
+PAR029,Aanya Dutta,Mother,parent29@example.com,9810456610,Email,Business,Active,
+PAR030,Vihaan Sharma,Father,parent30@example.com,9287817486,WhatsApp,Business,Active,STU172|STU499
+PAR031,Saanvi Kumar,Guardian,parent31@example.com,9867081033,All,Teacher,Active,STU105|STU284
+PAR032,Vivaan Ghosh,Mother,parent32@example.com,9713906726,WhatsApp,Business,Active,STU004|STU323|STU396
+PAR033,Neha Sharma,Mother,parent33@example.com,9279642615,SMS,Business,Active,STU278
+PAR034,Aanya Bose,Mother,parent34@example.com,9253674747,SMS,Private Sector,Active,STU477
+PAR035,Atharv Singh,Father,parent35@example.com,9067359634,SMS,Teacher,Active,
+PAR036,Ananya Kumar,Mother,parent36@example.com,9451226997,Email,Teacher,Active,STU282
+PAR037,Isha Chowdhury,Mother,parent37@example.com,9302987951,All,Doctor,Active,STU112
+PAR038,Sneha Bose,Father,parent38@example.com,9309141255,Email,Doctor,Active,STU062|STU389
+PAR039,Ishaan Dutta,Guardian,parent39@example.com,9956501308,Email,Teacher,Active,STU279|STU310|STU341
+PAR040,Rahul Verma,Father,parent40@example.com,9961020904,Email,Govt Service,Active,STU213|STU249
+PAR041,Vihaan Bose,Father,parent41@example.com,9050461609,Email,Business,Active,STU304
+PAR042,Karan Verma,Father,parent42@example.com,9382801156,WhatsApp,Private Sector,Active,STU233|STU498
+PAR043,Rohit Sengupta,Mother,parent43@example.com,9112372799,Email,Business,Active,
+PAR044,Priya Das,Mother,parent44@example.com,9395452292,All,Govt Service,Active,
+PAR045,Karan Singh,Mother,parent45@example.com,9525865749,SMS,Doctor,Active,STU204|STU232
+PAR046,Sai Roy,Father,parent46@example.com,9879596022,SMS,Govt Service,Active,STU063|STU107|STU186
+PAR047,Aadya Sengupta,Father,parent47@example.com,9499585356,WhatsApp,Private Sector,Active,STU075|STU217|STU402
+PAR048,Shaurya Banerjee,Father,parent48@example.com,9795539856,All,Doctor,Active,
+PAR049,Arjun Sengupta,Guardian,parent49@example.com,9884717303,All,Engineer,Active,STU091|STU124|STU286|STU289|STU425
+PAR050,Riya Banerjee,Guardian,parent50@example.com,9220003562,All,Doctor,Active,STU042|STU397
+PAR051,Atharv Chowdhury,Guardian,parent51@example.com,9304069729,All,Teacher,Active,
+PAR052,Aisha Chatterjee,Guardian,parent52@example.com,9079863079,All,Private Sector,Active,STU352|STU362
+PAR053,Atharv Bose,Mother,parent53@example.com,9251109298,WhatsApp,Doctor,Active,STU212
+PAR054,Shaurya Mukherjee,Father,parent54@example.com,9569002417,All,Govt Service,Active,STU485
+PAR055,Atharv Gupta,Mother,parent55@example.com,9009301025,WhatsApp,Private Sector,Active,
+PAR056,Krishna Banerjee,Mother,parent56@example.com,9318204217,All,Engineer,Active,STU098
+PAR057,Vivaan Banerjee,Mother,parent57@example.com,9920256974,All,Private Sector,Active,STU084|STU147|STU174|STU399
+PAR058,Aadya Bose,Guardian,parent58@example.com,9103954429,Email,Doctor,Active,STU346
+PAR059,Aditya Ghosh,Mother,parent59@example.com,9375029956,All,Business,Active,STU104|STU188|STU306|STU408
+PAR060,Aisha Mukherjee,Father,parent60@example.com,9247400890,Email,Engineer,Active,STU324
+PAR061,Arjun Sharma,Mother,parent61@example.com,9810401011,SMS,Doctor,Active,STU409
+PAR062,Krishna Roy,Guardian,parent62@example.com,9252776393,WhatsApp,Engineer,Active,STU414
+PAR063,Aisha Singh,Guardian,parent63@example.com,9248239339,WhatsApp,Teacher,Active,STU428
+PAR064,Ayaan Mukherjee,Mother,parent64@example.com,9449002310,SMS,Private Sector,Active,
+PAR065,Atharv Mukherjee,Mother,parent65@example.com,9269388510,WhatsApp,Engineer,Active,STU167|STU384
+PAR066,Diya Sharma,Father,parent66@example.com,9063579855,Email,Doctor,Active,STU076
+PAR067,Karan Sharma,Mother,parent67@example.com,9589643673,Email,Engineer,Active,STU193|STU363
+PAR068,Shaurya Verma,Mother,parent68@example.com,9283695870,Email,Engineer,Active,STU395
+PAR069,Vihaan Mukherjee,Father,parent69@example.com,9023577438,WhatsApp,Private Sector,Active,STU050
+PAR070,Rahul Sharma,Father,parent70@example.com,9523164177,SMS,Govt Service,Active,STU388
+PAR071,Arjun Sengupta,Father,parent71@example.com,9941727637,WhatsApp,Teacher,Active,
+PAR072,Aanya Banerjee,Father,parent72@example.com,9525524993,WhatsApp,Doctor,Active,STU449
+PAR073,Reyansh Sharma,Father,parent73@example.com,9665778415,SMS,Private Sector,Active,STU150|STU151|STU446
+PAR074,Saanvi Bose,Father,parent74@example.com,9198591188,WhatsApp,Private Sector,Active,STU189
+PAR075,Reyansh Ghosh,Mother,parent75@example.com,9318091340,SMS,Doctor,Active,STU177
+PAR076,Shaurya Bose,Guardian,parent76@example.com,9131723267,Email,Teacher,Active,STU238
+PAR077,Vivaan Das,Mother,parent77@example.com,9534366149,SMS,Doctor,Active,STU438
+PAR078,Shaurya Dutta,Guardian,parent78@example.com,9143243575,All,Govt Service,Active,STU266
+PAR079,Karan Bose,Mother,parent79@example.com,9580341139,All,Teacher,Active,STU270|STU319
+PAR080,Shaurya Bose,Mother,parent80@example.com,9383073582,All,Engineer,Active,
+PAR081,Saanvi Singh,Mother,parent81@example.com,9291545311,Email,Business,Active,STU065|STU328
+PAR082,Atharv Roy,Mother,parent82@example.com,9580122503,SMS,Govt Service,Active,
+PAR083,Sneha Roy,Guardian,parent83@example.com,9493844766,WhatsApp,Private Sector,Active,STU308|STU445
+PAR084,Krishna Chatterjee,Mother,parent84@example.com,9294159856,All,Govt Service,Active,
+PAR085,Vihaan Das,Father,parent85@example.com,9720177306,Email,Engineer,Active,STU021|STU165|STU209|STU377
+PAR086,Sai Verma,Mother,parent86@example.com,9099311193,WhatsApp,Business,Active,STU128|STU463
+PAR087,Ishaan Das,Father,parent87@example.com,9994452666,SMS,Engineer,Active,STU357|STU486
+PAR088,Aarav Ghosh,Father,parent88@example.com,9553328963,All,Govt Service,Active,
+PAR089,Ishaan Singh,Guardian,parent89@example.com,9745631335,SMS,Business,Active,STU371|STU458
+PAR090,Krishna Chowdhury,Mother,parent90@example.com,9277410915,WhatsApp,Private Sector,Active,STU229
+PAR091,Ishaan Bose,Father,parent91@example.com,9148872543,WhatsApp,Business,Active,STU259
+PAR092,Kiara Roy,Mother,parent92@example.com,9527219054,WhatsApp,Teacher,Active,
+PAR093,Rohit Chowdhury,Father,parent93@example.com,9120578635,SMS,Doctor,Active,STU178|STU185|STU262|STU464
+PAR094,Sai Sengupta,Mother,parent94@example.com,9233795062,All,Doctor,Active,STU053|STU192|STU448
+PAR095,Atharv Chatterjee,Mother,parent95@example.com,9924732375,SMS,Doctor,Active,STU250|STU476
+PAR096,Ayaan Roy,Guardian,parent96@example.com,9187406748,All,Govt Service,Active,STU452
+PAR097,Ishaan Chatterjee,Guardian,parent97@example.com,9123694042,All,Private Sector,Active,STU014|STU208
+PAR098,Rahul Sharma,Mother,parent98@example.com,9884388923,WhatsApp,Engineer,Active,STU337
+PAR099,Rahul Banerjee,Mother,parent99@example.com,9104013276,WhatsApp,Private Sector,Active,STU011
+PAR100,Aarav Gupta,Father,parent100@example.com,9863630622,WhatsApp,Govt Service,Active,STU226|STU292
+PAR101,Krishna Roy,Guardian,parent101@example.com,9633459637,Email,Private Sector,Active,STU280
+PAR102,Ishaan Verma,Mother,parent102@example.com,9453909272,WhatsApp,Engineer,Active,
+PAR103,Rohit Chowdhury,Father,parent103@example.com,9120762386,Email,Business,Active,
+PAR104,Vihaan Sengupta,Father,parent104@example.com,9605600198,All,Doctor,Active,STU136
+PAR105,Shaurya Singh,Mother,parent105@example.com,9864556094,SMS,Doctor,Active,
+PAR106,Karan Gupta,Father,parent106@example.com,9232358541,Email,Business,Active,
+PAR107,Ishaan Das,Mother,parent107@example.com,9241631253,WhatsApp,Engineer,Active,STU416
+PAR108,Rahul Bose,Mother,parent108@example.com,9531593519,Email,Business,Active,STU110|STU260
+PAR109,Atharv Das,Guardian,parent109@example.com,9047193632,SMS,Govt Service,Active,STU437
+PAR110,Ayaan Sengupta,Father,parent110@example.com,9648574208,Email,Doctor,Active,STU034|STU170|STU293|STU364
+PAR111,Arjun Ghosh,Mother,parent111@example.com,9932819368,All,Engineer,Active,STU273
+PAR112,Rohit Das,Father,parent112@example.com,9591716843,All,Teacher,Active,STU090|STU118
+PAR113,Neha Ghosh,Mother,parent113@example.com,9016581950,Email,Teacher,Active,STU436
+PAR114,Arjun Ghosh,Guardian,parent114@example.com,9875417876,Email,Engineer,Active,
+PAR115,Aanya Bose,Mother,parent115@example.com,9547787000,SMS,Teacher,Active,STU182|STU350
+PAR116,Atharv Chatterjee,Father,parent116@example.com,9291004621,Email,Govt Service,Active,STU114|STU268|STU465
+PAR117,Sneha Banerjee,Guardian,parent117@example.com,9596699819,SMS,Business,Active,
+PAR118,Karan Sharma,Father,parent118@example.com,9085279759,WhatsApp,Private Sector,Active,STU125|STU130
+PAR119,Rohit Banerjee,Mother,parent119@example.com,9428724404,WhatsApp,Teacher,Active,STU495
+PAR120,Sneha Dutta,Mother,parent120@example.com,9933862336,All,Engineer,Active,STU040|STU141
+PAR121,Sneha Banerjee,Father,parent121@example.com,9867411271,SMS,Govt Service,Active,STU239
+PAR122,Sneha Chatterjee,Mother,parent122@example.com,9181821334,SMS,Private Sector,Active,STU039|STU115|STU274
+PAR123,Aisha Ghosh,Guardian,parent123@example.com,9448735635,WhatsApp,Teacher,Active,
+PAR124,Krishna Sengupta,Father,parent124@example.com,9475093057,SMS,Govt Service,Active,STU037|STU179
+PAR125,Krishna Ghosh,Guardian,parent125@example.com,9897750005,All,Govt Service,Active,STU083|STU471
+PAR126,Rohit Sharma,Guardian,parent126@example.com,9155388945,All,Engineer,Active,
+PAR127,Ananya Mukherjee,Father,parent127@example.com,9803706508,Email,Doctor,Active,
+PAR128,Rahul Chatterjee,Father,parent128@example.com,9312738056,SMS,Engineer,Active,STU085|STU336|STU343
+PAR129,Pooja Ghosh,Mother,parent129@example.com,9431440923,SMS,Private Sector,Active,STU089|STU140|STU164|STU473
+PAR130,Aditya Gupta,Father,parent130@example.com,9663781388,All,Private Sector,Active,
+PAR131,Shaurya Kumar,Guardian,parent131@example.com,9370316215,WhatsApp,Teacher,Active,
+PAR132,Sai Verma,Guardian,parent132@example.com,9350760924,SMS,Govt Service,Active,STU257
+PAR133,Rohit Sengupta,Father,parent133@example.com,9735219045,SMS,Business,Active,STU187
+PAR134,Ayaan Mukherjee,Father,parent134@example.com,9333111744,All,Engineer,Active,STU202
+PAR135,Aarav Chowdhury,Mother,parent135@example.com,9986978320,All,Doctor,Active,STU225
+PAR136,Reyansh Dutta,Father,parent136@example.com,9420457828,WhatsApp,Engineer,Active,STU003|STU322
+PAR137,Vivaan Bose,Guardian,parent137@example.com,9367073893,Email,Private Sector,Active,STU302
+PAR138,Aanya Das,Father,parent138@example.com,9470546328,SMS,Govt Service,Active,STU051|STU120|STU255|STU387
+PAR139,Vihaan Gupta,Mother,parent139@example.com,9498947846,SMS,Engineer,Active,
+PAR140,Sai Ghosh,Father,parent140@example.com,9887564084,Email,Govt Service,Active,STU347
+PAR141,Rahul Verma,Mother,parent141@example.com,9272210230,WhatsApp,Govt Service,Active,STU467
+PAR142,Neha Bose,Guardian,parent142@example.com,9114083703,All,Teacher,Active,
+PAR143,Karan Singh,Father,parent143@example.com,9998800261,SMS,Engineer,Active,STU295
+PAR144,Shaurya Singh,Mother,parent144@example.com,9004086816,WhatsApp,Private Sector,Active,STU095|STU234|STU244|STU488
+PAR145,Riya Gupta,Guardian,parent145@example.com,9613468569,SMS,Engineer,Active,STU033|STU067|STU138|STU264
+PAR146,Priya Das,Guardian,parent146@example.com,9140016929,All,Private Sector,Active,
+PAR147,Meera Sengupta,Mother,parent147@example.com,9943188218,Email,Govt Service,Active,STU001|STU016
+PAR148,Aisha Verma,Mother,parent148@example.com,9774971908,Email,Teacher,Active,STU461
+PAR149,Reyansh Ghosh,Guardian,parent149@example.com,9131207355,All,Doctor,Active,STU030
+PAR150,Aditya Das,Father,parent150@example.com,9949520511,WhatsApp,Business,Active,
+PAR151,Saanvi Bose,Father,parent151@example.com,9376244172,Email,Teacher,Active,STU102|STU103|STU450
+PAR152,Rohit Sharma,Father,parent152@example.com,9188446828,SMS,Engineer,Active,
+PAR153,Pooja Chowdhury,Guardian,parent153@example.com,9295885887,WhatsApp,Engineer,Active,STU181|STU224|STU376|STU453
+PAR154,Karan Verma,Father,parent154@example.com,9425815669,All,Engineer,Active,
+PAR155,Saanvi Roy,Guardian,parent155@example.com,9147931154,WhatsApp,Teacher,Active,STU447
+PAR156,Reyansh Mukherjee,Father,parent156@example.com,9014392973,Email,Business,Active,STU078|STU321
+PAR157,Aditya Sharma,Guardian,parent157@example.com,9180854234,WhatsApp,Business,Active,STU166
+PAR158,Aadya Gupta,Mother,parent158@example.com,9222928083,Email,Govt Service,Active,STU052|STU325
+PAR159,Atharv Bose,Mother,parent159@example.com,9257517114,Email,Engineer,Active,
+PAR160,Atharv Singh,Guardian,parent160@example.com,9392605665,WhatsApp,Business,Active,STU132|STU245
+PAR161,Vihaan Kumar,Guardian,parent161@example.com,9390983607,All,Govt Service,Active,STU243|STU398
+PAR162,Rahul Roy,Father,parent162@example.com,9630753495,Email,Doctor,Active,STU160|STU199|STU285
+PAR163,Meera Banerjee,Mother,parent163@example.com,9446328851,WhatsApp,Engineer,Active,STU056|STU142|STU316|STU351
+PAR164,Vihaan Mukherjee,Guardian,parent164@example.com,9662297019,SMS,Private Sector,Active,STU173|STU373
+PAR165,Atharv Das,Father,parent165@example.com,9690420746,All,Teacher,Active,STU154|STU271|STU288
+PAR166,Ayaan Chatterjee,Father,parent166@example.com,9564160269,Email,Govt Service,Active,STU296
+PAR167,Isha Mukherjee,Father,parent167@example.com,9745251164,All,Business,Active,STU081|STU144|STU349
+PAR168,Saanvi Sengupta,Guardian,parent168@example.com,9878325530,Email,Engineer,Active,STU117|STU356
+PAR169,Reyansh Roy,Mother,parent169@example.com,9690818875,All,Doctor,Active,
+PAR170,Arjun Ghosh,Mother,parent170@example.com,9274407794,SMS,Engineer,Active,STU074|STU152
+PAR171,Kiara Mukherjee,Father,parent171@example.com,9772198603,All,Doctor,Active,STU444
+PAR172,Vivaan Das,Father,parent172@example.com,9295223140,All,Doctor,Active,STU214|STU460
+PAR173,Saanvi Das,Mother,parent173@example.com,9538277837,WhatsApp,Business,Active,
+PAR174,Karan Das,Father,parent174@example.com,9796963733,Email,Engineer,Active,STU066|STU435
+PAR175,Ishaan Roy,Mother,parent175@example.com,9204031359,WhatsApp,Engineer,Active,STU375|STU454
+PAR176,Saanvi Dutta,Father,parent176@example.com,9707641030,SMS,Doctor,Active,STU139
+PAR177,Diya Sengupta,Father,parent177@example.com,9945089540,WhatsApp,Doctor,Active,STU265|STU400
+PAR178,Shaurya Mukherjee,Mother,parent178@example.com,9069199791,Email,Doctor,Active,STU299
+PAR179,Rahul Chowdhury,Father,parent179@example.com,9511552105,Email,Doctor,Active,STU227
+PAR180,Pooja Sengupta,Guardian,parent180@example.com,9596908306,All,Business,Active,STU041
+PAR181,Priya Gupta,Mother,parent181@example.com,9531455139,WhatsApp,Business,Active,STU097
+PAR182,Atharv Sengupta,Father,parent182@example.com,9230430446,All,Private Sector,Active,
+PAR183,Priya Sengupta,Father,parent183@example.com,9479432095,WhatsApp,Business,Active,
+PAR184,Krishna Verma,Father,parent184@example.com,9444639713,SMS,Business,Active,
+PAR185,Aadya Roy,Father,parent185@example.com,9414215706,All,Engineer,Active,STU491
+PAR186,Aanya Singh,Mother,parent186@example.com,9330567656,WhatsApp,Engineer,Active,STU038|STU411
+PAR187,Karan Sharma,Guardian,parent187@example.com,9335119929,Email,Business,Active,STU060|STU099|STU153|STU500
+PAR188,Reyansh Das,Mother,parent188@example.com,9838098992,SMS,Govt Service,Active,STU334|STU469
+PAR189,Kavya Roy,Father,parent189@example.com,9207249671,SMS,Business,Active,STU146|STU374|STU418
+PAR190,Arjun Gupta,Mother,parent190@example.com,9160421769,SMS,Govt Service,Active,STU459
+PAR191,Atharv Gupta,Father,parent191@example.com,9246687446,Email,Doctor,Active,
+PAR192,Sneha Ghosh,Mother,parent192@example.com,9187599717,All,Govt Service,Active,STU077|STU116
+PAR193,Priya Mukherjee,Mother,parent193@example.com,9090434738,WhatsApp,Business,Active,STU272|STU300
+PAR194,Rohit Dutta,Mother,parent194@example.com,9454849038,All,Govt Service,Active,
+PAR195,Ishaan Sengupta,Mother,parent195@example.com,9047497282,Email,Private Sector,Active,
+PAR196,Vihaan Gupta,Father,parent196@example.com,9720121577,Email,Teacher,Active,STU431
+PAR197,Meera Singh,Guardian,parent197@example.com,9033717307,All,Business,Active,STU462|STU481
+PAR198,Rahul Roy,Mother,parent198@example.com,9510324242,Email,Doctor,Active,STU184|STU307|STU358|STU466
+PAR199,Meera Kumar,Guardian,parent199@example.com,9307837115,All,Business,Active,STU339
+PAR200,Aditya Das,Father,parent200@example.com,9756300248,All,Engineer,Active,
+PAR201,Vivaan Kumar,Father,parent201@example.com,9390350536,Email,Doctor,Active,STU080|STU176|STU190
+PAR202,Sai Sengupta,Mother,parent202@example.com,9710715703,SMS,Doctor,Active,STU211|STU240|STU344
+PAR203,Pooja Gupta,Father,parent203@example.com,9657641266,SMS,Business,Active,
+PAR204,Rohit Mukherjee,Father,parent204@example.com,9025428242,SMS,Teacher,Active,STU161
+PAR205,Neha Sengupta,Guardian,parent205@example.com,9640239776,WhatsApp,Doctor,Active,
+PAR206,Reyansh Das,Guardian,parent206@example.com,9118996806,WhatsApp,Govt Service,Active,STU470
+PAR207,Vihaan Kumar,Mother,parent207@example.com,9679877142,All,Engineer,Active,STU158|STU410
+PAR208,Sai Kumar,Mother,parent208@example.com,9572858535,SMS,Doctor,Active,STU194
+PAR209,Karan Sengupta,Father,parent209@example.com,9866160301,SMS,Govt Service,Active,STU025|STU100|STU197|STU267
+PAR210,Aditya Banerjee,Father,parent210@example.com,9507786955,SMS,Govt Service,Active,STU207
+PAR211,Reyansh Singh,Father,parent211@example.com,9690301306,SMS,Teacher,Active,STU401|STU426|STU441
+PAR212,Ishaan Sharma,Mother,parent212@example.com,9860363531,All,Teacher,Active,STU123|STU258
+PAR213,Shaurya Banerjee,Mother,parent213@example.com,9786319010,WhatsApp,Teacher,Active,STU451|STU478
+PAR214,Sai Ghosh,Guardian,parent214@example.com,9663812961,WhatsApp,Govt Service,Active,
+PAR215,Sneha Das,Mother,parent215@example.com,9106347152,All,Private Sector,Active,
+PAR216,Rohit Dutta,Guardian,parent216@example.com,9222651576,SMS,Doctor,Active,
+PAR217,Arjun Mukherjee,Mother,parent217@example.com,9229261297,Email,Business,Active,STU088|STU122|STU143
+PAR218,Ananya Chatterjee,Father,parent218@example.com,9799335633,SMS,Business,Active,STU287
+PAR219,Saanvi Sengupta,Mother,parent219@example.com,9360744611,SMS,Private Sector,Active,
+PAR220,Ayaan Gupta,Mother,parent220@example.com,9892018836,WhatsApp,Teacher,Active,
+PAR221,Ishaan Bose,Father,parent221@example.com,9339025963,Email,Private Sector,Active,STU113
+PAR222,Atharv Mukherjee,Mother,parent222@example.com,9043980265,SMS,Doctor,Active,STU119
+PAR223,Vihaan Verma,Mother,parent223@example.com,9161475953,WhatsApp,Teacher,Active,STU006|STU315
+PAR224,Ishaan Das,Mother,parent224@example.com,9826961069,Email,Teacher,Active,STU360|STU407|STU457
+PAR225,Karan Chowdhury,Mother,parent225@example.com,9235654853,WhatsApp,Govt Service,Active,STU026|STU073|STU390
+PAR226,Arjun Ghosh,Father,parent226@example.com,9152196210,All,Business,Active,STU311
+PAR227,Sai Gupta,Father,parent227@example.com,9227317014,SMS,Govt Service,Active,STU283|STU487
+PAR228,Vihaan Sharma,Father,parent228@example.com,9794470312,SMS,Govt Service,Active,STU251
+PAR229,Aarav Chowdhury,Mother,parent229@example.com,9271282346,SMS,Engineer,Active,STU456
+PAR230,Aadya Bose,Mother,parent230@example.com,9301287023,WhatsApp,Private Sector,Active,STU005|STU206|STU252
+PAR231,Isha Gupta,Mother,parent231@example.com,9375728233,All,Govt Service,Active,
+PAR232,Pooja Chatterjee,Father,parent232@example.com,9546760603,Email,Engineer,Active,
+PAR233,Rohit Das,Mother,parent233@example.com,9828379857,WhatsApp,Business,Active,STU415
+PAR234,Neha Das,Mother,parent234@example.com,9640900779,All,Business,Active,
+PAR235,Atharv Ghosh,Mother,parent235@example.com,9500810669,SMS,Engineer,Active,STU294
+PAR236,Ayaan Verma,Guardian,parent236@example.com,9453938966,WhatsApp,Business,Active,STU057|STU361
+PAR237,Rahul Sharma,Father,parent237@example.com,9150972103,Email,Govt Service,Active,
+PAR238,Rahul Sengupta,Mother,parent238@example.com,9810500721,All,Doctor,Active,STU024
+PAR239,Ayaan Gupta,Guardian,parent239@example.com,9625502200,Email,Doctor,Active,STU163|STU195|STU242
+PAR240,Karan Das,Mother,parent240@example.com,9963135336,Email,Doctor,Active,STU247
+PAR241,Meera Ghosh,Mother,parent241@example.com,9108484464,SMS,Doctor,Active,STU290|STU366
+PAR242,Arjun Chatterjee,Guardian,parent242@example.com,9284619573,WhatsApp,Doctor,Active,
+PAR243,Saanvi Sengupta,Guardian,parent243@example.com,9805198898,WhatsApp,Govt Service,Active,STU022|STU028|STU320
+PAR244,Shaurya Singh,Guardian,parent244@example.com,9168898669,All,Doctor,Active,STU420
+PAR245,Saanvi Das,Guardian,parent245@example.com,9416251131,SMS,Govt Service,Active,STU111|STU210|STU305
+PAR246,Atharv Banerjee,Father,parent246@example.com,9565929868,Email,Teacher,Active,STU036|STU422
+PAR247,Pooja Kumar,Mother,parent247@example.com,9852055453,All,Doctor,Active,
+PAR248,Aadya Bose,Guardian,parent248@example.com,9809654204,SMS,Private Sector,Active,STU019
+PAR249,Aisha Banerjee,Guardian,parent249@example.com,9241927254,All,Doctor,Active,STU106|STU355
+PAR250,Aanya Sharma,Mother,parent250@example.com,9296186881,Email,Teacher,Active,STU496
+PAR251,Vivaan Roy,Father,parent251@example.com,9617937794,SMS,Engineer,Active,
+PAR252,Diya Banerjee,Guardian,parent252@example.com,9793799625,All,Private Sector,Active,STU219|STU372|STU386
+PAR253,Aadya Das,Father,parent253@example.com,9500373738,Email,Doctor,Active,
+PAR254,Isha Sharma,Guardian,parent254@example.com,9280306706,WhatsApp,Private Sector,Active,
+PAR255,Arjun Singh,Father,parent255@example.com,9083391290,SMS,Doctor,Active,STU064|STU126
+PAR256,Rohit Sengupta,Mother,parent256@example.com,9130057342,WhatsApp,Doctor,Active,STU309
+PAR257,Aarav Singh,Father,parent257@example.com,9435421138,SMS,Teacher,Active,STU220|STU479
+PAR258,Arjun Bose,Guardian,parent258@example.com,9289059781,All,Private Sector,Active,
+PAR259,Atharv Sharma,Mother,parent259@example.com,9654131561,Email,Doctor,Active,STU281
+PAR260,Ayaan Chowdhury,Mother,parent260@example.com,9542967161,All,Engineer,Active,STU404|STU406
+PAR261,Aarav Dutta,Father,parent261@example.com,9150591465,SMS,Doctor,Active,
+PAR262,Sai Gupta,Father,parent262@example.com,9603207232,Email,Business,Active,STU261|STU421|STU423
+PAR263,Atharv Roy,Father,parent263@example.com,9468204636,SMS,Private Sector,Active,STU094|STU108|STU218|STU359
+PAR264,Arjun Mukherjee,Mother,parent264@example.com,9299262272,SMS,Business,Active,STU049|STU312|STU394
+PAR265,Diya Bose,Mother,parent265@example.com,9072708056,WhatsApp,Business,Active,STU275|STU345
+PAR266,Karan Banerjee,Father,parent266@example.com,9937549889,All,Govt Service,Active,STU068|STU329|STU379|STU492
+PAR267,Aarav Das,Mother,parent267@example.com,9954578534,All,Govt Service,Active,STU131
+PAR268,Aarav Verma,Mother,parent268@example.com,9995727210,SMS,Doctor,Active,STU013|STU148|STU369|STU385
+PAR269,Arjun Sengupta,Father,parent269@example.com,9339450452,WhatsApp,Business,Active,STU012|STU149
+PAR270,Vihaan Banerjee,Mother,parent270@example.com,9762197324,Email,Teacher,Active,STU432|STU468
+PAR271,Kiara Mukherjee,Father,parent271@example.com,9345800916,All,Private Sector,Active,
+PAR272,Atharv Das,Father,parent272@example.com,9467515271,Email,Teacher,Active,STU092|STU223|STU493
+PAR273,Vivaan Chatterjee,Mother,parent273@example.com,9286090835,WhatsApp,Teacher,Active,STU413
+PAR274,Diya Gupta,Father,parent274@example.com,9965782779,All,Engineer,Active,STU054
+PAR275,Vihaan Verma,Father,parent275@example.com,9798768244,Email,Teacher,Active,STU253
+PAR276,Karan Chowdhury,Mother,parent276@example.com,9417868397,WhatsApp,Govt Service,Active,STU008|STU429
+PAR277,Vihaan Singh,Father,parent277@example.com,9353832829,Email,Govt Service,Active,STU205
+PAR278,Kiara Bose,Father,parent278@example.com,9529394907,SMS,Teacher,Active,
+PAR279,Ayaan Sharma,Father,parent279@example.com,9654640350,Email,Private Sector,Active,
+PAR280,Isha Sharma,Father,parent280@example.com,9310221559,All,Doctor,Active,STU277
+PAR281,Rahul Chowdhury,Guardian,parent281@example.com,9290194454,WhatsApp,Engineer,Active,STU417
+PAR282,Vihaan Bose,Mother,parent282@example.com,9620101420,WhatsApp,Business,Active,STU020
+PAR283,Diya Gupta,Mother,parent283@example.com,9404712113,Email,Engineer,Active,STU497
+PAR284,Reyansh Gupta,Mother,parent284@example.com,9130746855,SMS,Engineer,Active,STU079|STU392
+PAR285,Aadya Sengupta,Mother,parent285@example.com,9820340452,SMS,Govt Service,Active,
+PAR286,Ayaan Verma,Guardian,parent286@example.com,9480564718,WhatsApp,Engineer,Active,STU332|STU378
+PAR287,Aisha Chowdhury,Father,parent287@example.com,9157340667,All,Private Sector,Active,STU010|STU046
+PAR288,Reyansh Roy,Father,parent288@example.com,9279638588,WhatsApp,Business,Active,STU256|STU330
+PAR289,Rohit Ghosh,Mother,parent289@example.com,9589598005,WhatsApp,Doctor,Active,STU353
+PAR290,Riya Sengupta,Father,parent290@example.com,9205684372,All,Govt Service,Active,
+PAR291,Atharv Gupta,Father,parent291@example.com,9051872215,Email,Doctor,Active,STU221
+PAR292,Rohit Ghosh,Mother,parent292@example.com,9058795475,WhatsApp,Teacher,Active,STU203|STU354
+PAR293,Kiara Bose,Guardian,parent293@example.com,9118836053,SMS,Business,Active,
+PAR294,Ishaan Gupta,Guardian,parent294@example.com,9683939425,WhatsApp,Govt Service,Active,STU297
+PAR295,Pooja Chatterjee,Mother,parent295@example.com,9282037741,Email,Doctor,Active,
+PAR296,Pooja Sengupta,Mother,parent296@example.com,9290276631,SMS,Teacher,Active,STU196
+PAR297,Aarav Sengupta,Mother,parent297@example.com,9350993980,WhatsApp,Engineer,Active,STU071|STU093
+PAR298,Priya Verma,Father,parent298@example.com,9703887682,SMS,Private Sector,Active,
+PAR299,Riya Bose,Father,parent299@example.com,9805273108,Email,Teacher,Active,STU180|STU298
+PAR300,Ishaan Das,Mother,parent300@example.com,9271995801,All,Private Sector,Active,STU169|STU215
+PAR301,Vihaan Ghosh,Father,parent301@example.com,9670990368,WhatsApp,Govt Service,Active,STU301|STU368|STU370
+PAR302,Ayaan Bose,Father,parent302@example.com,9364775750,All,Doctor,Active,STU032|STU348
+PAR303,Shaurya Ghosh,Mother,parent303@example.com,9510504960,WhatsApp,Private Sector,Active,STU043
+PAR304,Riya Bose,Mother,parent304@example.com,9072817802,All,Private Sector,Active,STU058|STU171|STU246
+PAR305,Diya Dutta,Guardian,parent305@example.com,9865862294,Email,Govt Service,Active,STU494
+PAR306,Aarav Sengupta,Guardian,parent306@example.com,9594347390,SMS,Private Sector,Active,STU087
+PAR307,Karan Roy,Mother,parent307@example.com,9700776709,All,Doctor,Active,STU069|STU412
+PAR308,Reyansh Dutta,Guardian,parent308@example.com,9437452172,SMS,Engineer,Active,STU222|STU263
+PAR309,Neha Roy,Father,parent309@example.com,9774345025,Email,Doctor,Active,
+PAR310,Shaurya Singh,Mother,parent310@example.com,9855235773,Email,Private Sector,Active,
+PAR311,Aditya Verma,Guardian,parent311@example.com,9914059936,Email,Business,Active,STU365
+PAR312,Ananya Das,Father,parent312@example.com,9333571512,All,Teacher,Active,STU023
+PAR313,Diya Banerjee,Guardian,parent313@example.com,9117768186,All,Teacher,Active,STU082
+PAR314,Atharv Chatterjee,Father,parent314@example.com,9817028714,WhatsApp,Govt Service,Active,STU191|STU380
+PAR315,Aditya Das,Father,parent315@example.com,9732813472,SMS,Engineer,Active,
+PAR316,Arjun Chatterjee,Guardian,parent316@example.com,9457027277,SMS,Business,Active,STU027
+PAR317,Aisha Chatterjee,Guardian,parent317@example.com,9054737417,WhatsApp,Private Sector,Active,STU035
+PAR318,Ananya Roy,Mother,parent318@example.com,9792167664,All,Private Sector,Active,STU044
+PAR319,Karan Kumar,Guardian,parent319@example.com,9516613350,Email,Private Sector,Active,STU333
+PAR320,Aditya Dutta,Guardian,parent320@example.com,9479592843,All,Business,Active,
+PAR321,Ayaan Sengupta,Mother,parent321@example.com,9221242115,WhatsApp,Business,Active,
+PAR322,Diya Chowdhury,Mother,parent322@example.com,9353196558,WhatsApp,Private Sector,Active,STU061|STU096
+PAR323,Ishaan Mukherjee,Mother,parent323@example.com,9997916219,WhatsApp,Engineer,Active,STU241
+PAR324,Shaurya Bose,Mother,parent324@example.com,9899942799,WhatsApp,Engineer,Active,STU489
+PAR325,Aditya Dutta,Father,parent325@example.com,9341736778,All,Govt Service,Active,STU326|STU340
+PAR326,Arjun Roy,Father,parent326@example.com,9387117428,Email,Doctor,Active,STU168|STU235
+PAR327,Rahul Singh,Guardian,parent327@example.com,9811031569,Email,Teacher,Active,STU017|STU134|STU443
+PAR328,Ananya Mukherjee,Mother,parent328@example.com,9221207844,WhatsApp,Teacher,Active,STU303|STU393|STU490
+PAR329,Riya Roy,Mother,parent329@example.com,9451890831,WhatsApp,Teacher,Active,
+PAR330,Karan Chowdhury,Guardian,parent330@example.com,9350350792,WhatsApp,Engineer,Active,STU162|STU254|STU269|STU482
+PAR331,Kavya Verma,Mother,parent331@example.com,9466428046,WhatsApp,Govt Service,Active,
+PAR332,Atharv Dutta,Mother,parent332@example.com,9491966682,WhatsApp,Doctor,Active,
+PAR333,Ishaan Dutta,Mother,parent333@example.com,9310791932,WhatsApp,Business,Active,STU440|STU483
+PAR334,Aarav Kumar,Mother,parent334@example.com,9004772032,All,Teacher,Active,STU007|STU419
+PAR335,Atharv Bose,Guardian,parent335@example.com,9217904903,SMS,Business,Active,STU055|STU236
+PAR336,Ayaan Banerjee,Father,parent336@example.com,9735416551,All,Engineer,Active,STU424
+PAR337,Vihaan Chatterjee,Mother,parent337@example.com,9999548141,Email,Teacher,Active,
+PAR338,Rahul Bose,Father,parent338@example.com,9449384240,WhatsApp,Business,Active,STU101
+PAR339,Ishaan Singh,Father,parent339@example.com,9115325305,Email,Private Sector,Active,STU314|STU317
+PAR340,Kavya Banerjee,Father,parent340@example.com,9286397001,Email,Business,Active,STU318|STU335|STU430
+PAR341,Aadya Verma,Mother,parent341@example.com,9434429062,WhatsApp,Doctor,Active,STU403|STU475
+PAR342,Vihaan Chowdhury,Mother,parent342@example.com,9530318630,Email,Private Sector,Active,
+PAR343,Kiara Mukherjee,Father,parent343@example.com,9928837297,Email,Private Sector,Active,STU018|STU121
+PAR344,Vihaan Ghosh,Mother,parent344@example.com,9918094380,All,Engineer,Active,STU145|STU382
+PAR345,Rahul Roy,Father,parent345@example.com,9278552775,WhatsApp,Engineer,Active,STU342|STU405|STU484
+PAR346,Meera Das,Father,parent346@example.com,9640006954,SMS,Business,Active,
+PAR347,Shaurya Roy,Father,parent347@example.com,9251820049,All,Doctor,Active,STU480
+PAR348,Meera Mukherjee,Guardian,parent348@example.com,9036387412,Email,Teacher,Active,STU002|STU086|STU434
+PAR349,Aarav Kumar,Father,parent349@example.com,9838501322,WhatsApp,Doctor,Active,STU381
+PAR350,Atharv Gupta,Father,parent350@example.com,9391447553,SMS,Doctor,Active,STU127

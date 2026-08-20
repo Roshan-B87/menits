@@ -1,0 +1,31 @@
+subject_id,subject_name,department,teacher_id
+SUB001,Arts 2,Social Science,TCH007
+SUB002,Hindi 4,Physical Education,TCH037
+SUB003,Science 1,Arts,TCH021
+SUB004,Arts 1,Social Science,TCH046
+SUB005,Social Science 1,Mathematics,TCH024
+SUB006,Arts 2,Arts,TCH017
+SUB007,English 4,Computer Science,TCH023
+SUB008,Mathematics 3,Arts,TCH010
+SUB009,Computer Science 4,Social Science,TCH014
+SUB010,Physical Education 3,Bengali,TCH034
+SUB011,English 4,Bengali,TCH022
+SUB012,Physical Education 1,Arts,TCH058
+SUB013,English 3,Science,TCH039
+SUB014,Physical Education 2,Arts,TCH039
+SUB015,Bengali 2,Mathematics,TCH005
+SUB016,Physical Education 4,Physical Education,TCH012
+SUB017,Computer Science 1,Mathematics,TCH044
+SUB018,Science 4,Science,TCH006
+SUB019,Computer Science 1,English,TCH035
+SUB020,Social Science 3,Hindi,TCH025
+SUB021,Physical Education 4,Hindi,TCH060
+SUB022,Hindi 4,Bengali,TCH056
+SUB023,Computer Science 4,Hindi,TCH013
+SUB024,Arts 3,English,TCH049
+SUB025,Arts 3,Social Science,TCH009
+SUB026,Arts 4,Science,TCH037
+SUB027,Science 2,Computer Science,TCH054
+SUB028,Physical Education 2,Arts,TCH044
+SUB029,English 4,Social Science,TCH015
+SUB030,Hindi 3,Mathematics,TCH019

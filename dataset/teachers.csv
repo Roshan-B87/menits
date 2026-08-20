@@ -1,0 +1,61 @@
+teacher_id,teacher_name,gender,email,phone,department,experience_years,joining_date,status
+TCH001,Isha Verma,Female,teacher1@xyzschool.edu,9640675708,English,19,2022-08-12,Active
+TCH002,Aarav Singh,Male,teacher2@xyzschool.edu,9649650728,Computer Science,11,2022-03-03,Active
+TCH003,Aditya Ghosh,Male,teacher3@xyzschool.edu,9811324548,Arts,9,2022-05-22,Active
+TCH004,Pooja Kumar,Female,teacher4@xyzschool.edu,9199532756,Physical Education,5,2020-08-02,Active
+TCH005,Sneha Singh,Female,teacher5@xyzschool.edu,9114489440,Mathematics,9,2021-03-09,Active
+TCH006,Isha Roy,Female,teacher6@xyzschool.edu,9422441727,Social Science,20,2022-04-15,Active
+TCH007,Saanvi Ghosh,Female,teacher7@xyzschool.edu,9831202937,English,2,2021-10-16,Active
+TCH008,Kavya Bose,Female,teacher8@xyzschool.edu,9373768446,Bengali,2,2020-07-31,Active
+TCH009,Pooja Das,Female,teacher9@xyzschool.edu,9000536907,Physical Education,20,2021-09-09,Active
+TCH010,Aadya Dutta,Female,teacher10@xyzschool.edu,9026830397,Physical Education,16,2020-04-13,Active
+TCH011,Isha Kumar,Female,teacher11@xyzschool.edu,9575849716,Mathematics,14,2021-01-22,Active
+TCH012,Aarav Mukherjee,Male,teacher12@xyzschool.edu,9761616841,Hindi,13,2020-11-27,Active
+TCH013,Karan Verma,Male,teacher13@xyzschool.edu,9726072247,Physical Education,11,2020-10-13,Active
+TCH014,Priya Kumar,Female,teacher14@xyzschool.edu,9413063318,Bengali,19,2022-01-27,Active
+TCH015,Kiara Verma,Female,teacher15@xyzschool.edu,9758108950,Computer Science,11,2021-03-12,Active
+TCH016,Neha Chatterjee,Female,teacher16@xyzschool.edu,9763710437,Science,15,2022-05-06,Active
+TCH017,Riya Singh,Female,teacher17@xyzschool.edu,9254106464,Arts,17,2020-05-16,Active
+TCH018,Krishna Bose,Male,teacher18@xyzschool.edu,9294821363,Bengali,19,2022-02-05,Active
+TCH019,Atharv Kumar,Male,teacher19@xyzschool.edu,9799122233,Social Science,10,2021-07-24,Active
+TCH020,Isha Gupta,Female,teacher20@xyzschool.edu,9987047112,English,5,2021-03-19,Active
+TCH021,Rahul Verma,Male,teacher21@xyzschool.edu,9032694316,English,14,2020-03-12,Active
+TCH022,Reyansh Mukherjee,Male,teacher22@xyzschool.edu,9683265922,Bengali,1,2020-08-03,Active
+TCH023,Priya Chowdhury,Female,teacher23@xyzschool.edu,9860964884,Physical Education,3,2022-09-12,Active
+TCH024,Sneha Dutta,Female,teacher24@xyzschool.edu,9981572584,English,16,2022-07-07,Active
+TCH025,Aadya Roy,Female,teacher25@xyzschool.edu,9833322606,Arts,2,2022-05-05,Active
+TCH026,Priya Sengupta,Female,teacher26@xyzschool.edu,9962649381,Bengali,9,2022-06-05,Active
+TCH027,Riya Roy,Female,teacher27@xyzschool.edu,9234102758,Physical Education,14,2020-09-01,Active
+TCH028,Diya Ghosh,Female,teacher28@xyzschool.edu,9361209656,Science,1,2022-09-07,Active
+TCH029,Karan Verma,Male,teacher29@xyzschool.edu,9065929043,Bengali,18,2021-06-24,Active
+TCH030,Sneha Kumar,Female,teacher30@xyzschool.edu,9786628279,Arts,4,2020-06-15,Active
+TCH031,Atharv Dutta,Male,teacher31@xyzschool.edu,9860418175,Hindi,9,2021-06-02,Active
+TCH032,Aadya Roy,Female,teacher32@xyzschool.edu,9347081293,Arts,19,2020-06-16,Active
+TCH033,Aditya Singh,Male,teacher33@xyzschool.edu,9861583928,English,18,2020-10-09,Active
+TCH034,Vihaan Kumar,Male,teacher34@xyzschool.edu,9124470697,Computer Science,17,2021-05-09,Active
+TCH035,Vivaan Sengupta,Male,teacher35@xyzschool.edu,9940100962,Physical Education,8,2020-07-15,Active
+TCH036,Aarav Dutta,Male,teacher36@xyzschool.edu,9973304525,Physical Education,8,2020-06-30,Active
+TCH037,Ayaan Bose,Male,teacher37@xyzschool.edu,9856395652,Arts,15,2022-05-27,Active
+TCH038,Rahul Mukherjee,Male,teacher38@xyzschool.edu,9181762543,Arts,12,2022-01-13,Active
+TCH039,Priya Dutta,Female,teacher39@xyzschool.edu,9845185940,Arts,20,2021-12-02,Active
+TCH040,Karan Gupta,Male,teacher40@xyzschool.edu,9519024336,Bengali,5,2022-09-27,Active
+TCH041,Aditya Verma,Male,teacher41@xyzschool.edu,9488931686,English,4,2022-06-24,Active
+TCH042,Riya Dutta,Female,teacher42@xyzschool.edu,9673118381,Social Science,7,2020-07-08,Active
+TCH043,Neha Sharma,Female,teacher43@xyzschool.edu,9631890264,Hindi,8,2022-03-02,Active
+TCH044,Kiara Dutta,Female,teacher44@xyzschool.edu,9887274617,Mathematics,5,2022-07-19,Active
+TCH045,Meera Roy,Female,teacher45@xyzschool.edu,9751454496,Computer Science,19,2020-08-08,Active
+TCH046,Ayaan Sharma,Male,teacher46@xyzschool.edu,9671643255,Science,16,2020-05-11,Active
+TCH047,Rahul Sharma,Male,teacher47@xyzschool.edu,9907524595,Arts,7,2021-05-05,Active
+TCH048,Ishaan Singh,Male,teacher48@xyzschool.edu,9782221712,Physical Education,13,2020-12-13,Active
+TCH049,Rahul Singh,Male,teacher49@xyzschool.edu,9198010470,Hindi,10,2021-08-30,Active
+TCH050,Aditya Gupta,Male,teacher50@xyzschool.edu,9084391713,English,9,2022-09-26,Active
+TCH051,Atharv Singh,Male,teacher51@xyzschool.edu,9612039055,Science,5,2022-05-16,Active
+TCH052,Atharv Chatterjee,Male,teacher52@xyzschool.edu,9019194372,Arts,15,2022-01-01,Active
+TCH053,Kavya Roy,Female,teacher53@xyzschool.edu,9885056003,Bengali,14,2022-07-30,Active
+TCH054,Isha Mukherjee,Female,teacher54@xyzschool.edu,9559981879,Hindi,18,2020-02-12,Active
+TCH055,Rahul Roy,Male,teacher55@xyzschool.edu,9099626659,Computer Science,11,2020-06-22,Active
+TCH056,Vivaan Chatterjee,Male,teacher56@xyzschool.edu,9984792771,English,7,2022-07-18,Active
+TCH057,Rahul Sengupta,Male,teacher57@xyzschool.edu,9193675727,Arts,16,2021-06-16,Active
+TCH058,Riya Dutta,Female,teacher58@xyzschool.edu,9236116234,Computer Science,6,2022-01-04,Active
+TCH059,Pooja Singh,Female,teacher59@xyzschool.edu,9127902007,Science,17,2020-05-24,Active
+TCH060,Diya Ghosh,Female,teacher60@xyzschool.edu,9157771457,English,8,2020-08-05,Active
